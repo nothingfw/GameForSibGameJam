@@ -9,6 +9,12 @@ public partial class Player : CharacterBody2D
     {
         var sprite = GetNode<Sprite2D>("Sprite2D");
         sprite.ZIndex = 1;
+        if (GameManager.PlayerSpawnPosition != Vector2.Zero)
+        {
+            GlobalPosition = GameManager.PlayerSpawnPosition;
+            GD.Print($"Игрок заспавнен в {GlobalPosition}");
+            GameManager.PlayerSpawnPosition = Vector2.Zero;
+        }
     }
     public override void _PhysicsProcess(double delta)
     {

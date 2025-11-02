@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://byjilmixdlsr2" path="res://AndrewSprite.webp" id="2_kne1u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e80uo"]
-size = Vector2(72.88458, 260.00006)
+size = Vector2(72.88458, 39.628387)
 
 [node name="Player" type="CharacterBody2D"]
 position = Vector2(2, 0)
@@ -16,6 +16,6 @@ scale = Vector2(0.65, 0.65)
 texture = ExtResource("2_kne1u")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(1715, 547.00006)
+position = Vector2(1715, 612.8396)
 scale = Vector2(1.0020201, 0.5975319)
 shape = SubResource("RectangleShape2D_e80uo")

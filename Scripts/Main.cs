@@ -14,7 +14,6 @@ public partial class Main : Node2D
 		GetNode<ColorRect>("CanvasLayer/ColorRect").ZIndex = 100;
 		GetNode<Sprite2D>("Sprite2D").ZIndex = 99;
 		ShowDialogue();
-		
 	}
 	
 	public override void _Input(InputEvent @event)
