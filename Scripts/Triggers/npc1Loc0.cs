@@ -5,7 +5,7 @@ public partial class npc1Loc0 : Area2D
     private bool _playerInRange;
     private string[] _dialogues =
     {
-        "Это ж тоже я 2!", "Ну да ладно...", "(конец демо)"
+        "ЩЩЩ!!!"
     };
 
     public override void _Ready()
