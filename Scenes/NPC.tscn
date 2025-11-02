@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://bi2yb2mds17ef"]
+
+[ext_resource type="Script" uid="uid://ch1ajem6vnjr2" path="res://Scripts/Npc.cs" id="1_ll5ud"]
+[ext_resource type="Texture2D" uid="uid://byjilmixdlsr2" path="res://AndrewSprite.webp" id="2_u1jv5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tciug"]
+size = Vector2(350, 350)
+
+[node name="NPC" type="Node2D"]
+script = ExtResource("1_ll5ud")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(955, 200)
+scale = Vector2(0.3018134, 0.32848835)
+texture = ExtResource("2_u1jv5")
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(13, -4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(942, 204)
+shape = SubResource("RectangleShape2D_tciug")
