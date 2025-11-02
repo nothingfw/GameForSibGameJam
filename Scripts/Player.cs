@@ -3,12 +3,16 @@ using Godot;
 public partial class Player : CharacterBody2D
 {
     private bool _dialogueActive;
-    [Export] public int speed = 500;
-    
+    [Export] public int Speed = 500;
+    public static Label HintLabel;
     public override void _Ready()
     {
+        HintLabel = GetNode<Label>("Label");
+        HintLabel.Visible = false;
+        
         var sprite = GetNode<Sprite2D>("Sprite2D");
         sprite.ZIndex = 1;
+        
         if (GameManager.PlayerSpawnPosition != Vector2.Zero)
         {
             GlobalPosition = GameManager.PlayerSpawnPosition;
@@ -31,13 +35,19 @@ public partial class Player : CharacterBody2D
             if (Input.IsActionPressed("ui_up"))
                 velocity.Y -= 1;
 
-            Velocity = velocity.Normalized() * speed;
+            Velocity = velocity.Normalized() * Speed;
             MoveAndSlide();
         }
     }
     
-     public void _on_Main_Dialogue_Unactive()
-     {
-         _dialogueActive = false;
-     }
+    public static void ShowHint(string text)
+    {
+        HintLabel.Text = text;
+        HintLabel.Visible = true;
+    }
+
+    public static void HideHint()
+    {
+        HintLabel.Visible = false;
+    }
 }

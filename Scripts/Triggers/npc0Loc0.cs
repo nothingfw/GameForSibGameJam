@@ -17,13 +17,19 @@ public partial class npc0Loc0 : Area2D
     private void OnBodyEntered(Node body)
     {
         if (body.IsInGroup("player"))
+        {
             _playerInRange = true;
+            Player.ShowHint("Press E");
+        }
     }
 
     private void OnBodyExited(Node body)
     {
         if (body.IsInGroup("player"))
+        {
             _playerInRange = false;
+            Player.HideHint();
+        }
     }
 
     public override void _Process(double delta)
@@ -32,7 +38,6 @@ public partial class npc0Loc0 : Area2D
         {
             var packedScene = ResourceLoader.Load<PackedScene>("res://Scenes/Main.tscn");
             var dialogue = packedScene.Instantiate<Main>();
-
             dialogue.SetDialogues(_dialogues);
             GetTree().Root.AddChild(dialogue);
         }

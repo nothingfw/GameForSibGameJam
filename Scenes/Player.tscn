@@ -1,10 +1,12 @@
-[gd_scene load_steps=4 format=3 uid="uid://b0lij7ra65gq8"]
+[gd_scene load_steps=5 format=3 uid="uid://b0lij7ra65gq8"]
 
 [ext_resource type="Script" uid="uid://bb8o2xesotkxj" path="res://Scripts/Player.cs" id="1_kpjcp"]
 [ext_resource type="Texture2D" uid="uid://byjilmixdlsr2" path="res://AndrewSprite.webp" id="2_kne1u"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e80uo"]
 size = Vector2(72.88458, 39.628387)
+
+[sub_resource type="LabelSettings" id="LabelSettings_kyqiw"]
 
 [node name="Player" type="CharacterBody2D"]
 position = Vector2(2, 0)
@@ -19,3 +21,15 @@ texture = ExtResource("2_kne1u")
 position = Vector2(1715, 612.8396)
 scale = Vector2(1.0020201, 0.5975319)
 shape = SubResource("RectangleShape2D_e80uo")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 1640.0
+offset_top = 354.00003
+offset_right = 1695.0
+offset_bottom = 377.00003
+scale = Vector2(2.6194715, 2.66761)
+text = "Press"
+label_settings = SubResource("LabelSettings_kyqiw")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 1
