@@ -34,7 +34,7 @@ public partial class npc0Loc0 : Area2D
 
     public override void _Process(double delta)
     {
-        if (_playerInRange && Input.IsActionJustPressed("interact"))
+        if (_playerInRange && Input.IsActionJustPressed("interact") && Main.IsDialogActive == false)
         {
             var packedScene = ResourceLoader.Load<PackedScene>("res://Scenes/Main.tscn");
             var dialogue = packedScene.Instantiate<Main>();
