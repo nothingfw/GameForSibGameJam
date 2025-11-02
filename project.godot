@@ -11,13 +11,29 @@ config_version=5
 [application]
 
 config/name="gameforgamejam"
-run/main_scene="uid://uugbt6mw2d0f"
+run/main_scene="uid://44ig1546fuhm"
 config/features=PackedStringArray("4.5", "C#", "Forward Plus")
+boot_splash/show_image=false
 config/icon="res://icon.svg"
+
+[autoload]
+
+Main="*res://Scenes/Main.tscn"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/show_image=false
+window/main_scene="uid://44ig1546fuhm"
 
 [dotnet]
 
 project/assembly_name="gameforgamejam"
+
+[global_group]
+
+player=""
 
 [input]
 

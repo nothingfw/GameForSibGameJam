@@ -1,0 +1,62 @@
+[gd_scene load_steps=3 format=3 uid="uid://44ig1546fuhm"]
+
+[ext_resource type="Script" uid="uid://crhu4fedc7i4y" path="res://Scripts/MainTitles.cs" id="1_cfqlv"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_drcwl"]
+font_size = 150
+
+[node name="Main_Titles" type="Node2D"]
+script = ExtResource("1_cfqlv")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="CanvasLayer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/Panel"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 356.0
+grow_horizontal = 2
+text = "Прозрение"
+label_settings = SubResource("LabelSettings_drcwl")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 1
+
+[node name="Button" type="Button" parent="CanvasLayer/Panel"]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -268.0
+offset_top = 376.0
+offset_right = -47.0
+offset_bottom = -213.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2.4580321, 0.21650618)
+
+[node name="Label2" type="Label" parent="CanvasLayer/Panel"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 641.0
+offset_top = 349.0
+offset_right = 641.0
+offset_bottom = 705.0
+grow_horizontal = 2
+scale = Vector2(0.34914285, 0.4266454)
+text = "Новая игра"
+label_settings = SubResource("LabelSettings_drcwl")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 1
+
+[connection signal="pressed" from="CanvasLayer/Panel/Button" to="." method="_on_start_button_pressed"]

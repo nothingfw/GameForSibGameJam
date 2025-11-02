@@ -1,0 +1,55 @@
+[gd_scene load_steps=6 format=3 uid="uid://bwjc14ocmsxu3"]
+
+[ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="1_5lwcu"]
+[ext_resource type="Texture2D" uid="uid://byjilmixdlsr2" path="res://AndrewSprite.webp" id="2_dl601"]
+[ext_resource type="Script" uid="uid://ckhsly7txwh7k" path="res://Scripts/Triggers/Exit0Loc1.cs" id="3_dl601"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cdloi"]
+size = Vector2(189.23079, 327.6923)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kojmx"]
+size = Vector2(54, 212)
+
+[node name="Location1" type="Node2D"]
+
+[node name="Player" parent="." groups=["player"] instance=ExtResource("1_5lwcu")]
+top_level = true
+position = Vector2(3, -1)
+scale = Vector2(1.004216, 1)
+
+[node name="npc0" type="Node" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="npc0"]
+position = Vector2(116, 541)
+scale = Vector2(0.65, 0.65)
+texture = ExtResource("2_dl601")
+
+[node name="Area2D" type="Area2D" parent="npc0"]
+position = Vector2(-98, 437)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="npc0/Area2D"]
+position = Vector2(214.5, 99.5)
+scale = Vector2(0.65, 0.65)
+shape = SubResource("RectangleShape2D_cdloi")
+
+[node name="npc1" type="Node" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="npc1"]
+position = Vector2(318, 223)
+scale = Vector2(0.65, 0.65)
+texture = ExtResource("2_dl601")
+
+[node name="Area2D" type="Area2D" parent="npc1"]
+position = Vector2(-942, 99)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="npc1/Area2D"]
+position = Vector2(1262, 125)
+scale = Vector2(0.65, 0.65)
+shape = SubResource("RectangleShape2D_cdloi")
+
+[node name="Area2D" type="Area2D" parent="."]
+script = ExtResource("3_dl601")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(1917, 571)
+shape = SubResource("RectangleShape2D_kojmx")

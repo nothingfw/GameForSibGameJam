@@ -3,10 +3,16 @@ using Godot;
 public partial class Player : CharacterBody2D
 {
     private bool _dialogueActive;
-    [Export] public int speed = 250;
+    [Export] public int speed = 500;
+    
+    public override void _Ready()
+    {
+        var sprite = GetNode<Sprite2D>("Sprite2D");
+        sprite.ZIndex = 1;
+    }
     public override void _PhysicsProcess(double delta)
     {
-        if (_dialogueActive == false)
+        if (Main.IsDialogActive == false)
         {
             Vector2 velocity = new Vector2();
 
@@ -23,14 +29,9 @@ public partial class Player : CharacterBody2D
             MoveAndSlide();
         }
     }
-
-    public void _on_Npc_Dialogue_Triggered()
-    {
-        _dialogueActive = true;
-    }
     
-    public void _on_Main_Dialogue_Unactive()
-    {
-        _dialogueActive = false;
-    }
+     public void _on_Main_Dialogue_Unactive()
+     {
+         _dialogueActive = false;
+     }
 }

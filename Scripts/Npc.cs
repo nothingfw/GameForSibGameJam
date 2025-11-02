@@ -30,11 +30,6 @@ public partial class Npc : Node2D
         }
     }
 
-    public void _on_Main_Dialogue_Unactive()
-    {
-        _dialogueActive = false;
-    }
-
     public override void _Process(double delta)
     {
         if (_dialogueActive == false && _playerInRange && Input.IsActionJustPressed("interact"))
@@ -47,5 +42,10 @@ public partial class Npc : Node2D
             GD.Print("Сейчас активен диалог!");
         else if (Input.IsActionJustPressed("interact"))
             GD.Print("Нажата Е вне тригера!");
+    }
+
+    public void _on_Main_Dialogue_Unactive()
+    {
+        _dialogueActive = false;
     }
 }
