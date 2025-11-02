@@ -1,0 +1,39 @@
+[gd_scene load_steps=3 format=3 uid="uid://ddpsfmn75p1kn"]
+
+[ext_resource type="Script" uid="uid://kegbixboqfia" path="res://GameMenu.cs" id="1_r7qr8"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_in7i6"]
+font_size = 60
+
+[node name="GameMenu" type="Node2D"]
+script = ExtResource("1_r7qr8")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_left = 743.0
+offset_top = 216.99998
+offset_right = 783.0
+offset_bottom = 257.0
+scale = Vector2(10.162743, 15.369361)
+color = Color(0.15, 0.15, 0.15, 0.6745098)
+
+[node name="Label" type="Label" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 10.922248
+offset_top = 16.461323
+offset_right = 132.92226
+offset_bottom = 39.461323
+scale = Vector2(0.043088336, 0.08157317)
+text = "Выйти из игры"
+label_settings = SubResource("LabelSettings_in7i6")
+
+[node name="Button" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 9.249473
+offset_top = 15.615486
+offset_right = 17.249474
+offset_bottom = 23.615486
+scale = Vector2(2.96691, 1.0409476)
+
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button" to="." method="_closed_game"]
