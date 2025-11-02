@@ -3,6 +3,7 @@ using Godot;
 
 public partial class npc0Loc0 : Area2D
 {
+    [Export] private Texture2D[] _npcTextures;
     private bool _playerInRange;
     private string[] _dialogues =
     {
@@ -39,7 +40,7 @@ public partial class npc0Loc0 : Area2D
         {
             var packedScene = ResourceLoader.Load<PackedScene>("res://Scenes/Main.tscn");
             var dialogue = packedScene.Instantiate<Main>();
-            dialogue.SetDialogues(_dialogues);
+            dialogue.SetDialogues(_dialogues, _npcTextures);
             GetTree().Root.AddChild(dialogue);
         }
     }

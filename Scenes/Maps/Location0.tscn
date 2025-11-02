@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=3 uid="uid://cdbc8m1ic00qn"]
+[gd_scene load_steps=19 format=3 uid="uid://cdbc8m1ic00qn"]
 
 [ext_resource type="Script" uid="uid://p5pcifej2yno" path="res://Scripts/Location0.cs" id="1_w78ii"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_30nde"]
@@ -7,6 +7,8 @@
 [ext_resource type="Script" uid="uid://c31pgi1xtt01a" path="res://Scripts/Triggers/Exit0Loc0.cs" id="4_30nde"]
 [ext_resource type="Script" uid="uid://bvl0ifrg1cg1q" path="res://Scripts/Triggers/npc0Loc0.cs" id="4_b7xbr"]
 [ext_resource type="Script" uid="uid://du30tr60y235r" path="res://Scripts/Triggers/npc1Loc0.cs" id="5_oj4lq"]
+[ext_resource type="Texture2D" uid="uid://dlg221pfw6r4k" path="res://B_awkward-BUST-.webp" id="6_arphy"]
+[ext_resource type="Texture2D" uid="uid://dvr5yg7kb84dl" path="res://B_biteself-BUST-.webp" id="8_3l1qn"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_m4o1c"]
 size = Vector2(184.61542, 307.6924)
@@ -66,6 +68,7 @@ position = Vector2(568, 283)
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("4_b7xbr")
+_npcTextures = Array[Texture2D]([ExtResource("6_arphy"), ExtResource("6_arphy"), ExtResource("6_arphy")])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="npc0/Area2D"]
 position = Vector2(215.25, 103)
@@ -84,6 +87,7 @@ position = Vector2(-626, 659)
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("5_oj4lq")
+_npcTextures = Array[Texture2D]([ExtResource("8_3l1qn")])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="npc1/Area2D"]
 position = Vector2(1006, 61)

@@ -1,7 +1,6 @@
-[gd_scene load_steps=5 format=3 uid="uid://uugbt6mw2d0f"]
+[gd_scene load_steps=4 format=3 uid="uid://uugbt6mw2d0f"]
 
 [ext_resource type="Script" uid="uid://c0exesbjxlb3j" path="res://Scripts/Main.cs" id="1_uu6xs"]
-[ext_resource type="Texture2D" uid="uid://dlg221pfw6r4k" path="res://B_awkward-BUST-.webp" id="2_uu6xs"]
 
 [sub_resource type="FontVariation" id="FontVariation_idj7w"]
 
@@ -21,11 +20,13 @@ anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = -432.0
-offset_bottom = -429.0
+offset_left = 244.0
+offset_top = -428.0
+offset_right = 244.0
+offset_bottom = -425.0
 grow_horizontal = 2
 grow_vertical = 0
-scale = Vector2(1, 144)
+scale = Vector2(0.7275294, 140.89862)
 color = Color(0.04, 0.04, 0.04, 0.83137256)
 
 [node name="Label" type="Label" parent="CanvasLayer/ColorRect"]
@@ -34,18 +35,17 @@ anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = -3.0
-offset_bottom = 96.0
+offset_top = -2.1909075
+offset_bottom = 96.80909
 grow_horizontal = 2
 grow_vertical = 0
-scale = Vector2(0.99999183, 0.03030348)
+scale = Vector2(1, 0.009)
 text = "Это ж тоже я"
 label_settings = SubResource("LabelSettings_cm0pq")
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 1
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(515, 543)
-scale = Vector2(1.8, 1.96)
-texture = ExtResource("2_uu6xs")
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer"]
+position = Vector2(436.22498, 613.255)
+scale = Vector2(1.6828647, 1.7058471)
