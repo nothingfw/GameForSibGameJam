@@ -8,7 +8,6 @@ public partial class GameMenu : Node2D
 	private Button _exit;
 	public override void _Ready()
 	{
-		
 		_text.GetNode<Label>("CanvasLayer/ColorRect/Label");
 		_text.ZIndex = 99;
 		_menu.GetNode<ColorRect>("CanvasLayer/ColorRect");

@@ -13,7 +13,7 @@ config_version=5
 config/name="gameforgamejam"
 run/main_scene="uid://44ig1546fuhm"
 config/features=PackedStringArray("4.5", "C#", "Forward Plus")
-boot_splash/image="uid://cgfgo01jhqqlv"
+boot_splash/show_image=false
 config/icon="res://icon.svg"
 
 [autoload]

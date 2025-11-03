@@ -5,6 +5,13 @@
     <EnableDynamicLoading>true</EnableDynamicLoading>
   </PropertyGroup>
   <ItemGroup>
-    <Folder Include="Scenes\Maps\" />
+    <Content Include="ChibiSprite.png" />
+    <Content Include="ChibiSprite.png.import" />
+    <Content Include="Exit0Loc6.cs.uid" />
+    <Content Include="Exit1Loc6.cs.uid" />
+    <Content Include="Exit2Loc6.cs.uid" />
+    <Content Include="Scenes\Maps\Location6.tscn" />
+    <Content Include="Scripts\Location4.cs.uid" />
+    <Content Include="Scripts\Location6.cs.uid" />
   </ItemGroup>
 </Project>

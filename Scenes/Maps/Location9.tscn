@@ -1,0 +1,63 @@
+[gd_scene load_steps=9 format=3 uid="uid://cyblf6sgck3a8"]
+
+[ext_resource type="Texture2D" uid="uid://ccicj7lxhl8ql" path="res://Back/Location9.jpg" id="1_bau72"]
+[ext_resource type="Script" uid="uid://bu2rqefw5ru5k" path="res://Scripts/Location9.cs" id="1_ncsfy"]
+[ext_resource type="Texture2D" uid="uid://dmp72c3nlsug4" path="res://Back/Location9Sprite.png" id="2_vyedx"]
+[ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="3_egiu7"]
+[ext_resource type="Script" uid="uid://boyvjamxgo0e2" path="res://Scripts/Triggers/Exit0Loc9.cs" id="5_iqw0q"]
+[ext_resource type="Script" uid="uid://t8txaiglxwl2" path="res://Scripts/Triggers/Exit1Loc9.cs" id="6_26xw3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n1871"]
+size = Vector2(634.5, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yhgyp"]
+size = Vector2(47.5, 694.25)
+
+[node name="Location9" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1_ncsfy")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_bau72")
+centered = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(1056.0001, 390.00003)
+scale = Vector2(1.4986968, 1.5072464)
+texture = ExtResource("2_vyedx")
+offset = Vector2(0, -100)
+
+[node name="Player" parent="." groups=["player"] instance=ExtResource("3_egiu7")]
+y_sort_enabled = true
+position = Vector2(951, 942.99994)
+scale = Vector2(1.2222426, 1.2839307)
+
+[node name="Area2D2" type="Area2D" parent="."]
+script = ExtResource("5_iqw0q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(955.75, 1077)
+shape = SubResource("RectangleShape2D_n1871")
+
+[node name="Area2D3" type="Area2D" parent="."]
+script = ExtResource("6_26xw3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D3"]
+position = Vector2(11, 592.125)
+shape = SubResource("RectangleShape2D_yhgyp")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(216, 420, 241, 350, 643, 332, 1150, 334, 1202, 334, 1647, 344, 1697, 408, 1688, 416, 1211, 406, 716, 406)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(1777, 419, 1800, 436, 1826, 438, 1857, 438, 1878, 427, 1880, 414, 1861, 402, 1820, 394, 1793, 398)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="StaticBody2D"]
+build_mode = 1
+polygon = PackedVector2Array(-1, 1081, 2, 243, 175, 203, 321, 219, 595, 210, 750, 225, 1166, 213, 1377, 211, 1571, 207, 1796, 242, 1922, 266, 1920, 1079)

@@ -1,0 +1,105 @@
+﻿[gd_scene load_steps=14 format=3 uid="uid://cqll3vk6160hf"]
+
+[ext_resource type="Script" uid="uid://ddthgpfnrdkbe" path="res://Scripts/Location6.cs" id="1_obj8y"]
+[ext_resource type="Texture2D" uid="uid://dwca4ne6dh4vg" path="res://Back/Location6.png" id="1_opct8"]
+[ext_resource type="Script" uid="uid://dcb0h0piws8d2" path="res://Exit0Loc6.cs" id="2_obj8y"]
+[ext_resource type="Script" uid="uid://ciqb12rdcqjic" path="res://Exit1Loc6.cs" id="3_13a7w"]
+[ext_resource type="Script" uid="uid://duoquumsqgymm" path="res://Exit2Loc6.cs" id="4_qppdr"]
+[ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="6_8jipi"]
+[ext_resource type="Texture2D" uid="uid://b200i535x6le0" path="res://raw/Location6Sprites0.png" id="6_pmq5f"]
+[ext_resource type="Texture2D" uid="uid://dqq155j0a6so8" path="res://raw/Location6Sprites1.png" id="7_8jipi"]
+[ext_resource type="Texture2D" uid="uid://bl8h58hi5fv2p" path="res://raw/Location6Sprites2.png" id="8_37j26"]
+[ext_resource type="Texture2D" uid="uid://s7d01hfp1uij" path="res://raw/Location6Sprites3.png" id="9_emheo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_37j26"]
+size = Vector2(63.25, 376)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_emheo"]
+size = Vector2(763, 49)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_slxq1"]
+size = Vector2(63, 399)
+
+[node name="Location6" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1_obj8y")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(1.6161617, 1.6167666)
+texture = ExtResource("1_opct8")
+centered = false
+
+[node name="Area2D" type="Area2D" parent="."]
+script = ExtResource("2_obj8y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(14, 572)
+shape = SubResource("RectangleShape2D_37j26")
+
+[node name="Area2D2" type="Area2D" parent="."]
+script = ExtResource("3_13a7w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(941.5, 1069)
+shape = SubResource("RectangleShape2D_emheo")
+
+[node name="Area2D3" type="Area2D" parent="."]
+script = ExtResource("4_qppdr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D3"]
+position = Vector2(1889, 869)
+shape = SubResource("RectangleShape2D_slxq1")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+build_mode = 1
+polygon = PackedVector2Array(3, 760, 3, 1077, 1917, 1079, 1915, 147, 1325, 82, 728, 94, 211, 170, 5, 223)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(241, 420, 276, 438, 383, 394, 347, 375)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(833, 266, 1010, 267, 1012, 253, 836, 250)
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(1502, 404, 1538, 392, 1647, 432, 1607, 448)
+
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="StaticBody2D"]
+position = Vector2(0, 6)
+build_mode = 1
+polygon = PackedVector2Array(815, 638, 818, 606, 863, 587, 926, 582, 981, 583, 1025, 597, 1047, 615, 1062, 627, 1063, 642, 1028, 660, 969, 666, 895, 667, 830, 654)
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(305, 371)
+scale = Vector2(1.6136364, 1.6152694)
+texture = ExtResource("6_pmq5f")
+offset = Vector2(0, -15)
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(918, 242)
+scale = Vector2(1.6136364, 1.6152694)
+texture = ExtResource("7_8jipi")
+offset = Vector2(0, -18)
+
+[node name="Sprite2D4" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(1578, 381)
+scale = Vector2(1.6136364, 1.6152694)
+texture = ExtResource("8_37j26")
+offset = Vector2(0, -15)
+
+[node name="Sprite2D5" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(954, 608)
+scale = Vector2(1.6136364, 1.6152694)
+texture = ExtResource("9_emheo")
+offset = Vector2(0, -90)
+
+[node name="Player" parent="." groups=["player"] instance=ExtResource("6_8jipi")]
+y_sort_enabled = true
+position = Vector2(112, 545)

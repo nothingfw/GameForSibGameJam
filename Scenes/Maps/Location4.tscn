@@ -1,13 +1,17 @@
-[gd_scene load_steps=5 format=3 uid="uid://b1ukgpqwjhv3g"]
+[gd_scene load_steps=7 format=3 uid="uid://b1ukgpqwjhv3g"]
 
+[ext_resource type="Script" uid="uid://b5hpimqelp2pc" path="res://Scripts/Location4.cs" id="1_j575n"]
 [ext_resource type="Texture2D" uid="uid://dqjsjn5ehw6a3" path="res://Back/Location4.jpg" id="1_mqfjy"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_b3se4"]
 [ext_resource type="Script" uid="uid://bf4lok3brvqmk" path="res://Scripts/Triggers/Exit0Loc4.cs" id="3_b3se4"]
+[ext_resource type="Texture2D" uid="uid://7dfg8nn4rh1u" path="res://Back/Location4Pugalo.png" id="4_gx2sj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gx2sj"]
 size = Vector2(38, 171)
 
 [node name="Location4" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1_j575n")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 scale = Vector2(1.4999999, 1.4999999)
@@ -34,3 +38,10 @@ polygon = PackedVector2Array(-1, 899, 52, 828, 69, 701, 69, 445, 85, 333, 142, 2
 
 [node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="StaticBody2D"]
 polygon = PackedVector2Array(1204, 650, 1208, 686, 1252, 677, 1237, 631)
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(1325, 542)
+scale = Vector2(1.4933773, 1.4963505)
+texture = ExtResource("4_gx2sj")
+offset = Vector2(0, -50)

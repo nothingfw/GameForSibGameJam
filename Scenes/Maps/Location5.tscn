@@ -1,9 +1,9 @@
-[gd_scene load_steps=6 format=3 uid="uid://cqll3vk6160hf"]
+[gd_scene load_steps=6 format=3 uid="uid://c326gx0esnsnq"]
 
-[ext_resource type="Texture2D" uid="uid://c7j3iq3rdwadp" path="res://Back/Location6.png" id="1_ukhmf"]
+[ext_resource type="Texture2D" uid="uid://jantu51rkgs2" path="res://Back/Location5.png" id="1_mnxj4"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_mnxj4"]
 [ext_resource type="Script" uid="uid://ci64t8owes5oa" path="res://Scripts/Triggers/Exit0Loc5.cs" id="3_ukhmf"]
-[ext_resource type="Script" uid="uid://dp1ck2cqvg11n" path="res://Scripts/Triggers/Exi1Loc5.cs" id="4_mnxj4"]
+[ext_resource type="Script" uid="uid://on8u25os8gv2" path="res://Scripts/Triggers/Exit1Loc5.cs" id="4_mnxj4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_opct8"]
 size = Vector2(86.72714, 108.5)
@@ -13,7 +13,7 @@ size = Vector2(86.72714, 108.5)
 [node name="Sprite2D" type="Sprite2D" parent="."]
 position = Vector2(960.4644, 540)
 scale = Vector2(0.97, 1)
-texture = ExtResource("1_ukhmf")
+texture = ExtResource("1_mnxj4")
 
 [node name="Player" parent="." groups=["player"] instance=ExtResource("2_mnxj4")]
 position = Vector2(131, 748)

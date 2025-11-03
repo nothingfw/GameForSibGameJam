@@ -57,6 +57,93 @@ offset_right = 22.752447
 offset_bottom = 22.83471
 scale = Vector2(1.0076336, 0.5043479)
 
+[node name="Button6" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = -0.09839864
+offset_top = 18.218065
+offset_right = 22.752447
+offset_bottom = 26.218067
+scale = Vector2(1.0076336, 0.5043479)
+
+[node name="Button7" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 0.29519594
+offset_top = 21.861677
+offset_right = 23.146042
+offset_bottom = 29.86168
+scale = Vector2(1.0076336, 0.5043479)
+
+[node name="Button8" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 0.1967973
+offset_top = 25.570354
+offset_right = 23.047642
+offset_bottom = 33.570354
+scale = Vector2(1.0076336, 0.5043479)
+
+[node name="Button9" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 0.1967973
+offset_top = 29.27903
+offset_right = 23.047642
+offset_bottom = 37.27903
+scale = Vector2(1.0076336, 0.5043479)
+
+[node name="Button10" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 0.1967973
+offset_top = 32.59732
+offset_right = 23.047642
+offset_bottom = 40.59732
+scale = Vector2(1.0076336, 0.5043479)
+
+[node name="Button11" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_top = 36.305996
+offset_right = 22.850845
+offset_bottom = 44.305996
+scale = Vector2(1.0076336, 0.5043479)
+
+[node name="Button12" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 23.714073
+offset_top = 0.45545292
+offset_right = 46.56492
+offset_bottom = 8.455454
+scale = Vector2(0.676977, 0.8220163)
+
+[node name="Button13" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 24.894855
+offset_top = 8.19813
+offset_right = 47.7457
+offset_bottom = 16.198132
+scale = Vector2(0.5481211, 0.98972815)
+
+[node name="Button14" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 24.402863
+offset_top = 16.591452
+offset_right = 47.253708
+offset_bottom = 24.591454
+scale = Vector2(0.57665604, 0.8154688)
+
+[node name="Button15" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 23.91087
+offset_top = 24.594387
+offset_right = 46.761715
+offset_bottom = 32.594387
+scale = Vector2(0.64555067, 0.8089652)
+
+[node name="Button16" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 24.402863
+offset_top = 32.402126
+offset_right = 47.253708
+offset_bottom = 40.402126
+scale = Vector2(0.6427992, 0.90093946)
+
 [node name="Label" type="Label" parent="CanvasLayer"]
 anchors_preset = -1
 anchor_left = -0.0010416667
@@ -127,8 +214,178 @@ text = "Location4"
 label_settings = SubResource("LabelSettings_s2vry")
 metadata/_edit_use_anchors_ = true
 
+[node name="Label6" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = -0.0010416667
+anchor_top = -0.0018518377
+anchor_right = 0.20989583
+anchor_bottom = 0.060185187
+offset_left = 742.0
+offset_top = 496.0
+offset_right = 742.0
+offset_bottom = 496.0
+text = "Location5"
+label_settings = SubResource("LabelSettings_s2vry")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label7" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = -0.0010416667
+anchor_top = -0.0018518377
+anchor_right = 0.20989583
+anchor_bottom = 0.060185187
+offset_left = 745.0
+offset_top = 550.0
+offset_right = 745.0
+offset_bottom = 550.0
+text = "Location6"
+label_settings = SubResource("LabelSettings_s2vry")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label8" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = -0.0010416667
+anchor_top = -0.0018518377
+anchor_right = 0.20989583
+anchor_bottom = 0.060185187
+offset_left = 746.0
+offset_top = 607.0
+offset_right = 746.0
+offset_bottom = 607.0
+text = "Location7"
+label_settings = SubResource("LabelSettings_s2vry")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label9" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = -0.0010416667
+anchor_top = -0.0018518377
+anchor_right = 0.20989583
+anchor_bottom = 0.060185187
+offset_left = 747.0
+offset_top = 662.0
+offset_right = 747.0
+offset_bottom = 662.0
+text = "Location8"
+label_settings = SubResource("LabelSettings_s2vry")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label10" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = -0.0010416667
+anchor_top = -0.0018518377
+anchor_right = 0.20989583
+anchor_bottom = 0.060185187
+offset_left = 747.0
+offset_top = 719.0
+offset_right = 747.0
+offset_bottom = 719.0
+text = "Location9"
+label_settings = SubResource("LabelSettings_s2vry")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label11" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = -0.0010416667
+anchor_top = -0.0018518377
+anchor_right = 0.20989583
+anchor_bottom = 0.060185187
+offset_left = 745.0
+offset_top = 771.0
+offset_right = 745.0
+offset_bottom = 771.0
+text = "Location10"
+label_settings = SubResource("LabelSettings_s2vry")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label12" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = 0.12916666
+anchor_top = -0.0018518377
+anchor_right = 0.20989583
+anchor_bottom = 0.125
+offset_left = 742.0
+offset_top = 209.99998
+offset_right = 742.0
+offset_bottom = 210.0
+text = "Location11"
+label_settings = SubResource("LabelSettings_s2vry")
+autowrap_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Label13" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = 0.12864584
+anchor_top = -0.0018518377
+anchor_right = 0.20989583
+anchor_bottom = 0.125
+offset_left = 743.0
+offset_top = 326.0
+offset_right = 743.0
+offset_bottom = 326.0
+text = "Location12"
+label_settings = SubResource("LabelSettings_s2vry")
+autowrap_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Label14" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = 0.123958334
+anchor_top = -0.0018518518
+anchor_right = 0.20989583
+anchor_bottom = 0.125
+offset_left = 750.0
+offset_top = 448.0
+offset_right = 750.0
+offset_bottom = 448.0
+text = "Location13"
+label_settings = SubResource("LabelSettings_s2vry")
+autowrap_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Label15" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = 0.13020833
+anchor_top = -0.0018518377
+anchor_right = 0.20989583
+anchor_bottom = 0.125
+offset_left = 737.0
+offset_top = 567.0
+offset_right = 737.0
+offset_bottom = 567.0
+text = "Location14"
+label_settings = SubResource("LabelSettings_s2vry")
+autowrap_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Label16" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = 0.12916666
+anchor_top = -0.0018518377
+anchor_right = 0.20989583
+anchor_bottom = 0.125
+offset_left = 755.0
+offset_top = 694.0
+offset_right = 755.0
+offset_bottom = 694.0
+text = "Location15"
+label_settings = SubResource("LabelSettings_s2vry")
+autowrap_mode = 1
+metadata/_edit_use_anchors_ = true
+
 [connection signal="pressed" from="CanvasLayer/ColorRect/Button" to="." method="_getButton0"]
 [connection signal="pressed" from="CanvasLayer/ColorRect/Button2" to="." method="_getButton1"]
 [connection signal="pressed" from="CanvasLayer/ColorRect/Button3" to="." method="_getButton2"]
 [connection signal="pressed" from="CanvasLayer/ColorRect/Button4" to="." method="_getButton3"]
 [connection signal="pressed" from="CanvasLayer/ColorRect/Button5" to="." method="_getButton4"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button6" to="." method="_getButton5"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button7" to="." method="_getButton6"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button8" to="." method="_getButton7"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button9" to="." method="_getButton8"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button10" to="." method="_getButton9"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button11" to="." method="_getButton10"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button12" to="." method="_getButton11"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button13" to="." method="_getButton12"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button14" to="." method="_getButton13"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button15" to="." method="_getButton14"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button16" to="." method="_getButton15"]
