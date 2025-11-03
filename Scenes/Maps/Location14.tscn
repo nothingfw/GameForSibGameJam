@@ -1,0 +1,38 @@
+[gd_scene load_steps=4 format=3 uid="uid://bvdy1jirpucwb"]
+
+[ext_resource type="Texture2D" uid="uid://bn5ml75454frl" path="res://Back/Location14.png" id="1_ekqne"]
+[ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_qxv5u"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vq5ty"]
+size = Vector2(208, 202.8125)
+
+[node name="Location14" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(959, 540)
+texture = ExtResource("1_ekqne")
+
+[node name="Player" parent="." groups=["player"] instance=ExtResource("2_qxv5u")]
+position = Vector2(155, 427)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+build_mode = 1
+polygon = PackedVector2Array(0, 217, -4, 830, 222, 869, 276, 446, 309, 367, 354, 406, 409, 591, 539, 1084, 703, 1074, 785, 573, 939, 583, 1040, 762, 1058, 1002, 1377, 1029, 1448, 721, 1477, 291, 1582, 322, 1703, 298, 1771, 312, 1796, 363, 1804, 474, 1769, 700, 1913, 801, 1913, 248, 1635, 199, 1360, -4, 1297, 936, 1145, 786, 1144, 501, 1136, 318, 1292, 275, 1297, -8, 1208, -4, 1233, 187, 1175, 197, 1130, 47, 1017, 125, 1013, 166, 908, 191, 890, -4, 703, 0, 703, 156, 793, 252, 1029, 275, 1021, 437, 676, 369, 629, 577, 592, 359, 483, -8, 224, 0, 239, 152, 204, 240, 156, 248, 122, 183, 54, 168)
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(330, 21)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(1583, 637.40625)
+shape = SubResource("RectangleShape2D_vq5ty")
+
+[node name="Area2D2" type="Area2D" parent="."]
+position = Vector2(17, 17)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(-1, 623)
+shape = SubResource("RectangleShape2D_vq5ty")
