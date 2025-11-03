@@ -1,8 +1,14 @@
-[gd_scene load_steps=7 format=3 uid="uid://gkfpylo8x0oj"]
+[gd_scene load_steps=13 format=3 uid="uid://gkfpylo8x0oj"]
 
 [ext_resource type="Script" uid="uid://dugt76psstdnk" path="res://Location10.cs" id="1_gr38e"]
 [ext_resource type="Texture2D" uid="uid://dchvqxcd83wvd" path="res://Back/Location10.jpg" id="2_61uoe"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="3_61uoe"]
+[ext_resource type="Texture2D" uid="uid://b7fgjcv3v3d6h" path="res://Back/Location10Sprite0.png" id="4_itry4"]
+[ext_resource type="Texture2D" uid="uid://txbc4htp1d2c" path="res://Back/Location10Sprite5.png" id="5_c10vl"]
+[ext_resource type="Texture2D" uid="uid://bl0ndammod2aa" path="res://Back/Location10Sprite4.png" id="6_6bn8q"]
+[ext_resource type="Texture2D" uid="uid://d0hnpyuk847lt" path="res://Back/Location10Sprite1.png" id="7_bjqn2"]
+[ext_resource type="Texture2D" uid="uid://dx0ikpi4iomoo" path="res://Back/Location10Sprite2.png" id="8_if1k6"]
+[ext_resource type="Texture2D" uid="uid://1r68daos3e3c" path="res://Back/Location10Sprite3.png" id="9_uinei"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ui1uc"]
 size = Vector2(63, 282.5)
@@ -14,14 +20,13 @@ size = Vector2(363, 20)
 size = Vector2(56, 287.5)
 
 [node name="Location10" type="Node2D"]
+y_sort_enabled = true
 script = ExtResource("1_gr38e")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 scale = Vector2(1.5, 1.5)
 texture = ExtResource("2_61uoe")
 centered = false
-
-[node name="Sprite2D2" type="Sprite2D" parent="."]
 
 [node name="StaticBody2D" type="StaticBody2D" parent="."]
 collision_layer = 2
@@ -44,6 +49,7 @@ build_mode = 1
 polygon = PackedVector2Array(827, 464, 688, 436, 674, 413, 715, 394, 780, 386, 845, 381, 897, 378, 934, 382, 993, 388, 1053, 403, 1078, 419, 1074, 436, 1052, 453, 956, 464, 893, 467)
 
 [node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="StaticBody2D"]
+position = Vector2(3, -4)
 build_mode = 1
 polygon = PackedVector2Array(3, 350, 97, 392, 164, 265, 295, 210, 485, 181, 723, 162, 934, 138, 1130, 125, 1388, 128, 1556, 143, 1717, 212, 1797, 305, 1921, 318, 1921, 619, 1918, 619, 1926, 727, 1921, 1078, 1846, 1077, 1681, 1078, 1507, 1075, 1253, 1077, 1087, 1082, 762, 1085, -2, 1080, -2, 632)
 
@@ -65,5 +71,46 @@ shape = SubResource("RectangleShape2D_dq3km")
 position = Vector2(1916, 461.25)
 shape = SubResource("RectangleShape2D_vkv5p")
 
-[node name="Player" parent="." instance=ExtResource("3_61uoe")]
-position = Vector2(503, 587)
+[node name="Player" parent="." groups=["player"] instance=ExtResource("3_61uoe")]
+y_sort_enabled = true
+position = Vector2(636.0001, 549)
+scale = Vector2(1.8337091, 1.9817196)
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(330.00003, 815.99994)
+scale = Vector2(1.4938525, 1.5023359)
+texture = ExtResource("4_itry4")
+offset = Vector2(0, -20)
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(452.5, 235.50003)
+scale = Vector2(1.5129311, 1.4834126)
+texture = ExtResource("5_c10vl")
+
+[node name="Sprite2D4" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(874.5, 389)
+scale = Vector2(1.5, 1.4876032)
+texture = ExtResource("6_6bn8q")
+
+[node name="Sprite2D5" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(1466.75, 723)
+scale = Vector2(1.5039676, 1.5185186)
+texture = ExtResource("7_bjqn2")
+
+[node name="Sprite2D6" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(1502, 299)
+scale = Vector2(1.4948808, 1.5118484)
+texture = ExtResource("8_if1k6")
+offset = Vector2(0, -50)
+
+[node name="Sprite2D7" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(805.00006, 239)
+scale = Vector2(1.5072463, 1.4983443)
+texture = ExtResource("9_uinei")
+offset = Vector2(0, -60)
