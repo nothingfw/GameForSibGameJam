@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://bqwmuukibyaox"]
 
 [ext_resource type="Texture2D" uid="uid://byybxsb3kqyru" path="res://Back/map.jpg" id="1_26yhd"]
-[ext_resource type="Script" uid="uid://cnfdx2tk7o2v5" path="res://Scenes/Map.cs" id="1_p3ir5"]
+[ext_resource type="Script" uid="uid://cnfdx2tk7o2v5" path="res://Scripts/Map.cs" id="1_p3ir5"]
 [ext_resource type="Texture2D" uid="uid://byjilmixdlsr2" path="res://AndrewSprite.webp" id="2_p3ir5"]
 
 [node name="Map" type="Node2D"]

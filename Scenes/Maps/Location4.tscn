@@ -1,0 +1,36 @@
+[gd_scene load_steps=5 format=3 uid="uid://b1ukgpqwjhv3g"]
+
+[ext_resource type="Texture2D" uid="uid://dqjsjn5ehw6a3" path="res://Back/Location4.jpg" id="1_mqfjy"]
+[ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_b3se4"]
+[ext_resource type="Script" uid="uid://bf4lok3brvqmk" path="res://Scripts/Triggers/Exit0Loc4.cs" id="3_b3se4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gx2sj"]
+size = Vector2(38, 171)
+
+[node name="Location4" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(1.4999999, 1.4999999)
+texture = ExtResource("1_mqfjy")
+centered = false
+
+[node name="Player" parent="." groups=["player"] instance=ExtResource("2_b3se4")]
+position = Vector2(62, 960)
+
+[node name="Area2D" type="Area2D" parent="."]
+script = ExtResource("3_b3se4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-4, 999)
+shape = SubResource("RectangleShape2D_gx2sj")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+build_mode = 1
+polygon = PackedVector2Array(-1, 899, 52, 828, 69, 701, 69, 445, 85, 333, 142, 226, 332, 191, 573, 221, 857, 191, 1210, 196, 1599, 246, 1811, 255, 1889, 353, 1916, 376, 1921, 1082, -2, 1080)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(1204, 650, 1208, 686, 1252, 677, 1237, 631)

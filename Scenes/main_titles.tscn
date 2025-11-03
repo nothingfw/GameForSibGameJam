@@ -1,6 +1,7 @@
-[gd_scene load_steps=3 format=3 uid="uid://44ig1546fuhm"]
+[gd_scene load_steps=4 format=3 uid="uid://44ig1546fuhm"]
 
 [ext_resource type="Script" uid="uid://crhu4fedc7i4y" path="res://Scripts/MainTitles.cs" id="1_cfqlv"]
+[ext_resource type="Texture2D" uid="uid://cgfgo01jhqqlv" path="res://Back/menu.jpg" id="2_0t7gf"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_drcwl"]
 font_size = 150
@@ -58,5 +59,10 @@ label_settings = SubResource("LabelSettings_drcwl")
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(1.4999999, 1.4999999)
+texture = ExtResource("2_0t7gf")
+centered = false
 
 [connection signal="pressed" from="CanvasLayer/Panel/Button" to="." method="_on_start_button_pressed"]

@@ -16,5 +16,7 @@ public partial class Map : Node2D
 		_icon = GetNode<Sprite2D>("Icon");
 		if (GameManager.CurrentScene < 3)
 			_icon.Position = new Vector2(230, 330);
+		else if (GameManager.CurrentScene is >= 4 and <= 99)
+			_icon.Position = new Vector2(343, 587);
 	}
 }

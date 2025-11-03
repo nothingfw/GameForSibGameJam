@@ -1,4 +1,4 @@
-[gd_scene load_steps=21 format=3 uid="uid://cdbc8m1ic00qn"]
+[gd_scene load_steps=24 format=3 uid="uid://cdbc8m1ic00qn"]
 
 [ext_resource type="Script" uid="uid://p5pcifej2yno" path="res://Scripts/Location0.cs" id="1_w78ii"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_30nde"]
@@ -11,12 +11,16 @@
 [ext_resource type="Texture2D" uid="uid://dvr5yg7kb84dl" path="res://B_biteself-BUST-.webp" id="8_3l1qn"]
 [ext_resource type="Texture2D" uid="uid://b1vtgs0dnvndu" path="res://B_content-BUST-.webp" id="9_0lq2f"]
 [ext_resource type="Texture2D" uid="uid://bcg0bwfx2pvyg" path="res://B_ohshit-BUST-.webp" id="10_4ifpw"]
+[ext_resource type="Script" uid="uid://brh7lp32n7a56" path="res://Scripts/Triggers/Exit1Loc0.cs" id="12_4ifpw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_m4o1c"]
 size = Vector2(184.61542, 307.6924)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tob1h"]
-size = Vector2(131, 197)
+size = Vector2(56.25, 57.694138)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fhlu5"]
+size = Vector2(75, 179)
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_fhlu5"]
 a = Vector2(968.5, 141)
@@ -46,6 +50,9 @@ b = Vector2(68, -209)
 a = Vector2(729, 438)
 b = Vector2(725, 264)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0lq2f"]
+size = Vector2(88.5, 93.5)
+
 [node name="Location0" type="Node2D"]
 script = ExtResource("1_w78ii")
 
@@ -56,7 +63,7 @@ scale = Vector2(1.5, 1.5)
 texture = ExtResource("2_nqsp5")
 
 [node name="Player" parent="." groups=["player"] instance=ExtResource("2_30nde")]
-position = Vector2(0, -2)
+position = Vector2(1818, 637)
 up_direction = Vector2(0, 1)
 
 [node name="npc0" type="Node" parent="."]
@@ -68,8 +75,6 @@ texture = ExtResource("3_b7xbr")
 
 [node name="Area2D" type="Area2D" parent="npc0"]
 position = Vector2(568, 283)
-collision_layer = 2
-collision_mask = 2
 script = ExtResource("4_b7xbr")
 _npcTextures = Array[Texture2D]([ExtResource("6_arphy"), ExtResource("6_arphy"), ExtResource("6_arphy")])
 
@@ -87,8 +92,6 @@ texture = ExtResource("3_b7xbr")
 
 [node name="Area2D" type="Area2D" parent="npc1"]
 position = Vector2(-626, 659)
-collision_layer = 2
-collision_mask = 2
 script = ExtResource("5_oj4lq")
 _npcTextures = Array[Texture2D]([ExtResource("8_3l1qn"), ExtResource("9_0lq2f"), ExtResource("6_arphy"), ExtResource("10_4ifpw")])
 
@@ -99,16 +102,23 @@ shape = SubResource("RectangleShape2D_m4o1c")
 
 [node name="Area2D" type="Area2D" parent="."]
 position = Vector2(-25, -7)
-collision_layer = 2
-collision_mask = 2
 script = ExtResource("4_30nde")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
-position = Vector2(542, 542)
+position = Vector2(737.125, 266.038)
 scale = Vector2(1, 1.0066191)
 shape = SubResource("RectangleShape2D_tob1h")
 
+[node name="Area2D2" type="Area2D" parent="."]
+script = ExtResource("12_4ifpw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(1943, 751.5)
+shape = SubResource("RectangleShape2D_fhlu5")
+
 [node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 2
+collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
 position = Vector2(952.5, 131)
@@ -136,3 +146,7 @@ shape = SubResource("SegmentShape2D_rqvoh")
 
 [node name="CollisionShape2D7" type="CollisionShape2D" parent="StaticBody2D"]
 shape = SubResource("SegmentShape2D_4ifpw")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(955.75, 299.75)
+shape = SubResource("RectangleShape2D_0lq2f")

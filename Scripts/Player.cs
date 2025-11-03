@@ -9,7 +9,7 @@ public partial class Player : CharacterBody2D
     {
         HintLabel = GetNode<Label>("Label");
         HintLabel.Visible = false;
-        
+        HintLabel.ZIndex = 1;
         var sprite = GetNode<Sprite2D>("Sprite2D");
         sprite.ZIndex = 1;
         

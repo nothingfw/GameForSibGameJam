@@ -1,0 +1,42 @@
+[gd_scene load_steps=6 format=3 uid="uid://dcunnmspyrloc"]
+
+[ext_resource type="Texture2D" uid="uid://j5gdt2r1ner1" path="res://Back/1.jpg" id="1_cqsiu"]
+[ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_h6tqq"]
+[ext_resource type="Script" uid="uid://dq6slckau5i5a" path="res://Scripts/Triggers/Exit0Loc3.cs" id="3_ypw08"]
+[ext_resource type="Script" uid="uid://bpc608pr4sc4p" path="res://Scripts/Triggers/Exit1Loc3.cs" id="4_h6tqq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5syb1"]
+size = Vector2(73.454285, 149)
+
+[node name="Location3" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(960.4644, 540)
+scale = Vector2(0.97, 1)
+texture = ExtResource("1_cqsiu")
+
+[node name="Player" parent="." groups=["player"] instance=ExtResource("2_h6tqq")]
+position = Vector2(89, 620)
+
+[node name="Area2D" type="Area2D" parent="."]
+script = ExtResource("3_ypw08")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-1, 680)
+shape = SubResource("RectangleShape2D_5syb1")
+
+[node name="Area2D2" type="Area2D" parent="."]
+script = ExtResource("4_h6tqq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(1827.0012, 1077)
+scale = Vector2(2.5866108, 0.19080569)
+shape = SubResource("RectangleShape2D_5syb1")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+build_mode = 1
+polygon = PackedVector2Array(-2, 603, 258, 655, 215, 408, 156, 178, -1, 66, 0, -5, 131, 12, 453, 37, 688, 56, 651, 167, 659, 296, 713, 410, 711, 538, 699, 645, 820, 755, 926, 836, 1013, 881, 1066, 662, 1099, 439, 1055, 249, 1031, 97, 995, 45, 1322, 68, 1601, 90, 1644, 109, 1569, 216, 1593, 274, 1658, 261, 1696, 173, 1756, 125, 1917, 155, 1921, 1080, 1675, 1079, 1730, 975, 1728, 837, 1752, 724, 1779, 583, 1820, 464, 1835, 300, 1840, 230, 1759, 235, 1734, 340, 1674, 369, 1596, 342, 1546, 403, 1684, 496, 1677, 586, 1502, 504, 1408, 425, 1507, 304, 1450, 241, 1358, 345, 1288, 295, 1334, 195, 1139, 142, 1174, 296, 1196, 416, 1182, 531, 1228, 596, 1306, 628, 1360, 554, 1551, 651, 1649, 725, 1598, 838, 1484, 770, 1385, 945, 1557, 993, 1536, 1077, 1279, 1078, 1229, 1019, 1325, 714, 1180, 674, 1118, 1025, 858, 970, 674, 925, 630, 765, 604, 673, 581, 581, 577, 475, 572, 355, 553, 149, 489, 100, 405, 114, 333, 162, 285, 233, 292, 323, 360, 400, 415, 573, 432, 661, 469, 783, 519, 892, 406, 867, 209, 805, -2, 750)

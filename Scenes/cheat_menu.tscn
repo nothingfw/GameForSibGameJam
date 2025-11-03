@@ -1,0 +1,134 @@
+[gd_scene load_steps=3 format=3 uid="uid://b360xckhc8n0y"]
+
+[ext_resource type="Script" uid="uid://dpvhxhsxgi4j7" path="res://Scripts/CheatMenu.cs" id="1_yiyve"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_s2vry"]
+font_size = 48
+
+[node name="CheatMenu" type="Node2D"]
+script = ExtResource("1_yiyve")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_left = 743.0
+offset_top = 216.99998
+offset_right = 783.0
+offset_bottom = 257.0
+scale = Vector2(10.162743, 15.369361)
+color = Color(0.15, 0.15, 0.15, 0.6745098)
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_right = 22.850845
+offset_bottom = 8.0
+scale = Vector2(1.0076336, 0.5043479)
+
+[node name="Button2" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 0.19679728
+offset_top = 3.9038713
+offset_right = 23.047642
+offset_bottom = 11.903872
+scale = Vector2(1.0076336, 0.5043479)
+
+[node name="Button3" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 0.19679728
+offset_top = 7.742677
+offset_right = 23.047642
+offset_bottom = 15.742678
+scale = Vector2(1.0076336, 0.5043479)
+
+[node name="Button4" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 0.09839864
+offset_top = 11.0609665
+offset_right = 22.949244
+offset_bottom = 19.060966
+scale = Vector2(1.0076336, 0.5043479)
+
+[node name="Button5" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = -0.09839864
+offset_top = 14.834708
+offset_right = 22.752447
+offset_bottom = 22.83471
+scale = Vector2(1.0076336, 0.5043479)
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = -0.0010416667
+anchor_top = -0.0018518377
+anchor_right = 0.20989583
+anchor_bottom = 0.060185187
+offset_left = 746.0
+offset_top = 218.99998
+offset_right = 746.0
+offset_bottom = 219.0
+text = "Location0"
+label_settings = SubResource("LabelSettings_s2vry")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label2" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = -0.0010416667
+anchor_top = -0.0018518518
+anchor_right = 0.20989583
+anchor_bottom = 0.060185187
+offset_left = 746.0
+offset_top = 273.0
+offset_right = 746.0
+offset_bottom = 273.0
+text = "Location1"
+label_settings = SubResource("LabelSettings_s2vry")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label3" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = -0.0010416667
+anchor_top = -0.0018518518
+anchor_right = 0.20989583
+anchor_bottom = 0.060185187
+offset_left = 746.0
+offset_top = 329.0
+offset_right = 746.0
+offset_bottom = 329.0
+text = "Location2"
+label_settings = SubResource("LabelSettings_s2vry")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label4" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = -0.0010416667
+anchor_top = -0.0018518518
+anchor_right = 0.20989583
+anchor_bottom = 0.060185187
+offset_left = 746.0
+offset_top = 385.0
+offset_right = 746.0
+offset_bottom = 385.0
+text = "Location3"
+label_settings = SubResource("LabelSettings_s2vry")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label5" type="Label" parent="CanvasLayer"]
+anchors_preset = -1
+anchor_left = -0.0010416667
+anchor_top = -0.0018518518
+anchor_right = 0.20989583
+anchor_bottom = 0.060185187
+offset_left = 745.0
+offset_top = 442.0
+offset_right = 745.0
+offset_bottom = 442.0
+text = "Location4"
+label_settings = SubResource("LabelSettings_s2vry")
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button" to="." method="_getButton0"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button2" to="." method="_getButton1"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button3" to="." method="_getButton2"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button4" to="." method="_getButton3"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button5" to="." method="_getButton4"]

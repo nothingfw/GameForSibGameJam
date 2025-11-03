@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://bwjc14ocmsxu3"]
+[gd_scene load_steps=8 format=3 uid="uid://bwjc14ocmsxu3"]
 
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="1_5lwcu"]
 [ext_resource type="Texture2D" uid="uid://byjilmixdlsr2" path="res://AndrewSprite.webp" id="2_dl601"]
@@ -10,11 +10,18 @@ size = Vector2(189.23079, 327.6923)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kojmx"]
 size = Vector2(54, 212)
 
+[sub_resource type="SystemFont" id="SystemFont_dl601"]
+subpixel_positioning = 0
+
+[sub_resource type="LabelSettings" id="LabelSettings_kojmx"]
+font = SubResource("SystemFont_dl601")
+font_size = 100
+
 [node name="Location1" type="Node2D"]
 
 [node name="Player" parent="." groups=["player"] instance=ExtResource("1_5lwcu")]
 top_level = true
-position = Vector2(3, -1)
+position = Vector2(1825, 530)
 scale = Vector2(1.004216, 1)
 
 [node name="npc0" type="Node" parent="."]
@@ -48,10 +55,16 @@ scale = Vector2(0.65, 0.65)
 shape = SubResource("RectangleShape2D_cdloi")
 
 [node name="Area2D" type="Area2D" parent="."]
-collision_layer = 2
-collision_mask = 2
 script = ExtResource("3_dl601")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
 position = Vector2(1917, 571)
 shape = SubResource("RectangleShape2D_kojmx")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 139.0
+offset_top = 740.0
+offset_right = 1812.0
+offset_bottom = 877.0
+text = "Тебя здесь быть не должно было"
+label_settings = SubResource("LabelSettings_kojmx")
