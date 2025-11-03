@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://uugbt6mw2d0f"]
+[gd_scene load_steps=5 format=3 uid="uid://uugbt6mw2d0f"]
 
 [ext_resource type="Script" uid="uid://c0exesbjxlb3j" path="res://Scripts/Main.cs" id="1_uu6xs"]
 
@@ -9,6 +9,9 @@ line_spacing = 0.0
 font = SubResource("FontVariation_idj7w")
 font_size = 48
 font_color = Color(0.95, 0.95, 0.95, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_r150o"]
+font_size = 10
 
 [node name="Main" type="Node2D"]
 script = ExtResource("1_uu6xs")
@@ -40,12 +43,48 @@ offset_bottom = 96.80909
 grow_horizontal = 2
 grow_vertical = 0
 scale = Vector2(1, 0.009)
-text = "Это ж тоже я"
 label_settings = SubResource("LabelSettings_cm0pq")
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 1
 
+[node name="Button" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 639.1495
+offset_top = -4.009976
+offset_right = 1442.9937
+offset_bottom = 3.990024
+scale = Vector2(0.6963804, 0.13390179)
+
+[node name="Label" type="Label" parent="CanvasLayer/ColorRect/Button"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+scale = Vector2(19.811817, 0.3634709)
+text = "Щ!"
+label_settings = SubResource("LabelSettings_r150o")
+horizontal_alignment = 1
+
+[node name="Button2" type="Button" parent="CanvasLayer/ColorRect"]
+layout_mode = 0
+offset_left = 635.02594
+offset_top = -1.9872444
+offset_right = 1438.8701
+offset_bottom = 6.0127554
+scale = Vector2(0.6963804, 0.13390179)
+
+[node name="Label" type="Label" parent="CanvasLayer/ColorRect/Button2"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+scale = Vector2(19.811817, 0.3634709)
+text = "Щ!"
+label_settings = SubResource("LabelSettings_r150o")
+horizontal_alignment = 1
+
 [node name="Sprite2D" type="Sprite2D" parent="CanvasLayer"]
 position = Vector2(436.22498, 613.255)
 scale = Vector2(1.6828647, 1.7058471)
+
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button" to="." method="Illusion"]
+[connection signal="pressed" from="CanvasLayer/ColorRect/Button2" to="." method="Illusion"]

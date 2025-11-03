@@ -3,10 +3,15 @@ using Godot;
 public partial class npc1Loc0 : Area2D
 {
     [Export] private Texture2D[] _npcTextures;
+    private int[] _indexChoices = {0};
     private bool _playerInRange;
     private string[] _dialogues =
     {
-        "ЩЩЩ!!!"
+        "щ-щ-щ-щ-щ", "щщ...", "Щ!"
+    };
+    private string[] _choices =
+    {
+        "щ?", "ЩЩЩ!!!"
     };
 
     public override void _Ready()
@@ -39,7 +44,7 @@ public partial class npc1Loc0 : Area2D
         {
             var packedScene = ResourceLoader.Load<PackedScene>("res://Scenes/Main.tscn");
             var dialogue = packedScene.Instantiate<Main>();
-            dialogue.SetDialogues(_dialogues, _npcTextures);
+            dialogue.SetDialogues(_dialogues, _npcTextures, _choices, _indexChoices);
             GetTree().Root.AddChild(dialogue);
         }
     }
