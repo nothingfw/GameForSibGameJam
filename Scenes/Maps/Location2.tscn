@@ -1,9 +1,10 @@
-[gd_scene load_steps=7 format=3 uid="uid://b4phiwd5rosmx"]
+[gd_scene load_steps=9 format=3 uid="uid://b4phiwd5rosmx"]
 
 [ext_resource type="Texture2D" uid="uid://d4ex855v5ft2y" path="res://Back/0.jpg" id="1_1l33g"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_52vma"]
 [ext_resource type="Script" uid="uid://dhgnr80widq82" path="res://Scripts/Triggers/Exit0Loc2.cs" id="3_moujg"]
 [ext_resource type="Script" uid="uid://cssanx0c0ptth" path="res://Scripts/Triggers/Exit1Loc2.cs" id="4_lhol1"]
+[ext_resource type="Script" uid="uid://cjdev3nvn6pb1" path="res://Scripts/Triggers/QTE0.cs" id="5_52vma"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_60ro8"]
 size = Vector2(42, 301.22925)
@@ -11,10 +12,13 @@ size = Vector2(42, 301.22925)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hakno"]
 size = Vector2(44, 128.86145)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_52vma"]
+size = Vector2(70, 71)
+
 [node name="Location2" type="Node2D"]
 
 [node name="Player" parent="." groups=["player"] instance=ExtResource("2_52vma")]
-position = Vector2(1847, 842)
+position = Vector2(69, 919)
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 position = Vector2(958, 540.2844)
@@ -46,3 +50,10 @@ collision_mask = 2
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
 build_mode = 1
 polygon = PackedVector2Array(-1, 951, 305, 800, 619, 710, 605, 530, 376, 612, 377, 292, 181, 348, 122, 409, 126, 569, 187, 550, 205, 669, -5, 777, -1, -3, 610, 0, 986, 2, 1292, 77, 1233, 165, 1310, 340, 1334, 414, 1327, 483, 1455, 513, 1569, 532, 1587, 616, 1623, 692, 1745, 710, 1915, 764, 1919, 1082, 1795, 1081, 1518, 971, 1273, 911, 1136, 891, 1205, 640, 1178, 577, 1100, 400, 1070, 285, 980, 139, 922, 52, 668, 102, 677, 181, 596, 260, 644, 413, 798, 332, 854, 492, 935, 781, 922, 881, 502, 911, 284, 944, 134, 1011, 19, 1082, -4, 1080)
+
+[node name="Area2D3" type="Area2D" parent="."]
+script = ExtResource("5_52vma")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D3"]
+position = Vector2(822, 33.5)
+shape = SubResource("RectangleShape2D_52vma")
