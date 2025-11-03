@@ -1,0 +1,38 @@
+[gd_scene load_steps=4 format=3 uid="uid://d3lq5bpugehb5"]
+
+[ext_resource type="Texture2D" uid="uid://dde4bbru6rqr0" path="res://Back/Location11.png" id="1_68r4f"]
+[ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_pvwtj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2er07"]
+size = Vector2(76, 139.5)
+
+[node name="Location11" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(959, 540)
+texture = ExtResource("1_68r4f")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+position = Vector2(-21.000061, -2.84375)
+scale = Vector2(0.99999994, 1.0021342)
+build_mode = 1
+polygon = PackedVector2Array(13, 372, 461, 405, 633, 464, 692, 561, 720, 759, 758, 813, 850, 827, 942, 773, 979, 492, 1034, 506, 1076, 473, 1081, 377, 1052, 290, 979, 306, 935, 212, 774, 198, 576, 238, 435, 257, 326, 176, 319, 2, 595, 9, 611, 113, 663, 150, 753, 108, 784, 51, 795, 0, 1180, 9, 1147, 285, 1159, 412, 1203, 572, 1220, 624, 1060, 662, 1081, 756, 1093, 796, 1385, 709, 1260, 73, 1720, 11, 1930, 2, 1932, 106, 1821, 242, 1694, 264, 1684, 339, 1736, 403, 1939, 436, 1939, 542, 1736, 549, 1618, 506, 1522, 372, 1522, 160, 1755, 134, 1602, 101, 1510, 129, 1449, 216, 1484, 492, 1515, 568, 1701, 620, 1946, 702, 1930, 938, 1644, 950, 1635, 879, 1486, 874, 1479, 947, 543, 1025, 550, 634, 15, 584)
+
+[node name="Player" parent="." groups=["player"] instance=ExtResource("2_pvwtj")]
+position = Vector2(192, 459)
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(17, 17)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(-39, 441)
+shape = SubResource("RectangleShape2D_2er07")
+
+[node name="Area2D2" type="Area2D" parent="."]
+position = Vector2(17, 17)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(1904, 455)
+shape = SubResource("RectangleShape2D_2er07")

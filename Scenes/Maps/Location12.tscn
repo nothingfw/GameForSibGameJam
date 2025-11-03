@@ -1,0 +1,47 @@
+[gd_scene load_steps=4 format=3 uid="uid://c6gwn7ofon0vu"]
+
+[ext_resource type="Texture2D" uid="uid://bphbc1q1qh5eb" path="res://Back/Location12.png" id="1_wt2cg"]
+[ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_74dg3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vq5ty"]
+size = Vector2(208, 202.8125)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(959, 540)
+texture = ExtResource("1_wt2cg")
+
+[node name="Player" parent="." groups=["player"] instance=ExtResource("2_74dg3")]
+position = Vector2(414, 272)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+build_mode = 1
+polygon = PackedVector2Array(-5, 147, -3, 178, 108, 162, 235, 203, 264, 250, 258, 287, 233, 312, 169, 340, 116, 353, 54, 353, 1, 342, 3, 640, 101, 511, 198, 472, 301, 476, 367, 505, 432, 564, 479, 634, 521, 722, 542, 859, 537, 974, 588, 934, 714, 893, 847, 885, 954, 895, 1032, 913, 1120, 951, 1184, 1018, 1182, 1070, 1515, 1082, 1484, 1029, 1511, 965, 1679, 901, 1706, 897, 1650, 835, 1681, 743, 1582, 735, 1541, 694, 1546, 657, 1638, 622, 1734, 634, 1792, 659, 1798, 694, 1889, 704, 1911, 716, 1917, 291, 1813, 351, 1597, 404, 1605, 443, 1578, 503, 1537, 525, 1433, 560, 1268, 529, 1192, 453, 1223, 369, 1112, 308, 960, 193, 915, 104, 837, 154, 718, 170, 597, 149, 514, 96, 525, 28, 576, -3, -5, -9)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(859, 457, 1011, 455, 1077, 419, 1081, 349, 989, 295, 866, 308, 818, 343, 804, 406)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(974, 755, 1100, 741, 1126, 694, 1081, 644, 989, 620, 907, 647, 874, 702, 911, 745)
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(1443, 856, 1506, 842, 1527, 809, 1511, 776, 1455, 755, 1371, 761, 1328, 799, 1352, 837, 1389, 854)
+
+[node name="Area2D" type="Area2D" parent="."]
+position = Vector2(330, 21)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(1031, 1060)
+shape = SubResource("RectangleShape2D_vq5ty")
+
+[node name="Area2D2" type="Area2D" parent="."]
+position = Vector2(17, 17)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(241, -11)
+shape = SubResource("RectangleShape2D_vq5ty")
