@@ -18,13 +18,15 @@ texture = ExtResource("1_hc8ks")
 centered = false
 
 [node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 2
+collision_mask = 2
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
 build_mode = 1
 polygon = PackedVector2Array(-3, 737, 177, 817, 271, 785, 312, 776, 646, 625, 688, 573, 668, 501, 661, 458, 658, 410, 1770, 391, 1817, 376, 1885, 384, 1914, 401, 1921, 1076, -1, 1076)
 
 [node name="Player" parent="." instance=ExtResource("2_xpsug")]
-position = Vector2(863.00006, 868.99994)
+position = Vector2(1157, 726)
 scale = Vector2(1.5277828, 1.6145847)
 
 [node name="Area2D" type="Area2D" parent="."]

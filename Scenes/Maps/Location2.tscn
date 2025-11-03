@@ -18,7 +18,7 @@ size = Vector2(70, 71)
 [node name="Location2" type="Node2D"]
 
 [node name="Player" parent="." groups=["player"] instance=ExtResource("2_52vma")]
-position = Vector2(69, 919)
+position = Vector2(97, 913)
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 position = Vector2(958, 540.2844)
