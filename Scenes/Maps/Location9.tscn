@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://cyblf6sgck3a8"]
+[gd_scene load_steps=11 format=3 uid="uid://cyblf6sgck3a8"]
 
 [ext_resource type="Texture2D" uid="uid://ccicj7lxhl8ql" path="res://Back/Location9.jpg" id="1_bau72"]
 [ext_resource type="Script" uid="uid://bu2rqefw5ru5k" path="res://Scripts/Location9.cs" id="1_ncsfy"]
@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="3_egiu7"]
 [ext_resource type="Script" uid="uid://boyvjamxgo0e2" path="res://Scripts/Triggers/Exit0Loc9.cs" id="5_iqw0q"]
 [ext_resource type="Script" uid="uid://t8txaiglxwl2" path="res://Scripts/Triggers/Exit1Loc9.cs" id="6_26xw3"]
+[ext_resource type="Texture2D" uid="uid://csy8jdfd181b3" path="res://Back/npc2.png" id="7_iqw0q"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_n1871"]
 size = Vector2(634.5, 20)
@@ -13,9 +14,19 @@ size = Vector2(634.5, 20)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yhgyp"]
 size = Vector2(47.5, 694.25)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_26xw3"]
+size = Vector2(184.61542, 307.6924)
+
 [node name="Location9" type="Node2D"]
 y_sort_enabled = true
 script = ExtResource("1_ncsfy")
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+y_sort_enabled = true
+position = Vector2(297, 581)
+scale = Vector2(0.33565748, 0.34249514)
+texture = ExtResource("7_iqw0q")
+offset = Vector2(0, -450)
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 scale = Vector2(1.5, 1.5)
@@ -31,8 +42,8 @@ offset = Vector2(0, -100)
 
 [node name="Player" parent="." groups=["player"] instance=ExtResource("3_egiu7")]
 y_sort_enabled = true
-position = Vector2(951, 942.99994)
-scale = Vector2(1.2222426, 1.2839307)
+position = Vector2(953.00006, 891)
+scale = Vector2(2.077613, 1.8743191)
 
 [node name="Area2D2" type="Area2D" parent="."]
 script = ExtResource("5_iqw0q")
@@ -61,3 +72,14 @@ polygon = PackedVector2Array(1777, 419, 1800, 436, 1826, 438, 1857, 438, 1878, 4
 [node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="StaticBody2D"]
 build_mode = 1
 polygon = PackedVector2Array(-1, 1081, 2, 243, 175, 203, 321, 219, 595, 210, 750, 225, 1166, 213, 1377, 211, 1571, 207, 1796, 242, 1922, 266, 1920, 1079)
+
+[node name="npc1" type="Node" parent="."]
+
+[node name="Area2D" type="Area2D" parent="npc1"]
+position = Vector2(-999, 410.02777)
+scale = Vector2(1.1585493, 1.1612191)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="npc1/Area2D"]
+position = Vector2(1091, 42.200012)
+scale = Vector2(0.75, 0.75)
+shape = SubResource("RectangleShape2D_26xw3")

@@ -50,7 +50,7 @@ position = Vector2(-382, 36)
 script = ExtResource("5_ypw08")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D3"]
-position = Vector2(822, 33.5)
+position = Vector2(791, 69)
 shape = SubResource("RectangleShape2D_t1vtr")
 
 [node name="Area2D4" type="Area2D" parent="."]
@@ -58,7 +58,7 @@ position = Vector2(894, 206)
 script = ExtResource("5_ypw08")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D4"]
-position = Vector2(822, 33.5)
+position = Vector2(796, 0)
 shape = SubResource("RectangleShape2D_t1vtr")
 
 [node name="Area2D5" type="Area2D" parent="."]
@@ -66,5 +66,5 @@ position = Vector2(437, 617)
 script = ExtResource("5_ypw08")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D5"]
-position = Vector2(822, 33.5)
+position = Vector2(718, 128)
 shape = SubResource("RectangleShape2D_t1vtr")

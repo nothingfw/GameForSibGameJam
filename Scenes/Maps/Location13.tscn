@@ -1,15 +1,21 @@
-[gd_scene load_steps=7 format=3 uid="uid://8pg2v4qdpavr"]
+[gd_scene load_steps=11 format=3 uid="uid://8pg2v4qdpavr"]
 
 [ext_resource type="Texture2D" uid="uid://t6d487hyth2c" path="res://Back/Location13.jpg" id="1_hc8ks"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_xpsug"]
 [ext_resource type="Script" uid="uid://dm8rd4m7ivrm3" path="res://Scripts/Triggers/Exit0Loc13.cs" id="3_xpsug"]
 [ext_resource type="Script" uid="uid://njn6l7a4qvq1" path="res://Scripts/Triggers/Exit1Loc13.cs" id="4_ysqlt"]
+[ext_resource type="Texture2D" uid="uid://bko130uhhl5fh" path="res://Back/npc1.png" id="5_58ibb"]
+[ext_resource type="Script" uid="uid://crqrm5uqm5f8g" path="res://Scenes/Maps/npc1.cs" id="6_fh0qw"]
+[ext_resource type="Texture2D" uid="uid://bk3pwy0xxnc4i" path="res://ChibiSpriteShadow.png" id="7_7cx70"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ysqlt"]
 size = Vector2(333.5, 66)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_58ibb"]
 size = Vector2(64.3125, 333.625)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0x3wv"]
+size = Vector2(184.61542, 307.6924)
 
 [node name="Location13" type="Node2D"]
 position = Vector2(-2, -19)
@@ -29,15 +35,15 @@ build_mode = 1
 polygon = PackedVector2Array(-3, 737, 177, 817, 271, 785, 312, 776, 646, 625, 688, 573, 668, 501, 661, 458, 658, 410, 1770, 391, 1817, 376, 1885, 384, 1914, 401, 1921, 1076, -1, 1076)
 
 [node name="Player" parent="." groups=["player"] instance=ExtResource("2_xpsug")]
-position = Vector2(786, 682)
-scale = Vector2(1.5277828, 1.6145847)
+position = Vector2(859, 761)
+scale = Vector2(1.7215583, 1.6268774)
 
 [node name="Area2D" type="Area2D" parent="."]
 position = Vector2(-5, -28)
 script = ExtResource("3_xpsug")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
-position = Vector2(855, 1059)
+position = Vector2(844, 1098)
 shape = SubResource("RectangleShape2D_ysqlt")
 
 [node name="Area2D2" type="Area2D" parent="."]
@@ -45,5 +51,25 @@ position = Vector2(565, -41)
 script = ExtResource("4_ysqlt")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
-position = Vector2(1282, 755)
+position = Vector2(1327, 682)
 shape = SubResource("RectangleShape2D_58ibb")
+
+[node name="npc1" type="Node" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="npc1"]
+y_sort_enabled = true
+position = Vector2(425, 571.4973)
+scale = Vector2(0.28983918, 0.2967398)
+texture = ExtResource("5_58ibb")
+
+[node name="Area2D" type="Area2D" parent="npc1"]
+position = Vector2(-856, 623.2794)
+scale = Vector2(1.0004036, 1.006087)
+script = ExtResource("6_fh0qw")
+_npcTextures1 = Array[Texture2D]([ExtResource("5_58ibb"), ExtResource("5_58ibb"), ExtResource("5_58ibb"), ExtResource("5_58ibb")])
+_npcTextures2 = Array[Texture2D]([ExtResource("7_7cx70"), ExtResource("7_7cx70"), ExtResource("7_7cx70"), ExtResource("7_7cx70")])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="npc1/Area2D"]
+position = Vector2(1275.4851, 16.619392)
+scale = Vector2(0.75, 0.75)
+shape = SubResource("RectangleShape2D_0x3wv")

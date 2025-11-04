@@ -29,7 +29,7 @@ public partial class CheatMenu : Node
 	private void _getButton4()
 	{
 		GetTree().ChangeSceneToFile("res://Scenes/Maps/Location4.tscn");
-		GameManager.PlayerSpawnPosition = new Vector2(62, 960);
+		GameManager.PlayerSpawnPosition = new Vector2(165, 878);
 		GameManager.CurrentScene = 4;
 	}    
 	private void _getButton5()
@@ -59,7 +59,7 @@ public partial class CheatMenu : Node
 	private void _getButton9()
 	{
 		GetTree().ChangeSceneToFile("res://Scenes/Maps/Location9.tscn");
-		GameManager.PlayerSpawnPosition = new Vector2(951, 942);
+		GameManager.PlayerSpawnPosition = new Vector2(951, 900);
 		GameManager.CurrentScene = 9;
 	} 
 	private void _getButton10()

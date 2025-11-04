@@ -1,11 +1,7 @@
-[gd_scene load_steps=8 format=3 uid="uid://bwjc14ocmsxu3"]
+[gd_scene load_steps=6 format=3 uid="uid://bwjc14ocmsxu3"]
 
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="1_5lwcu"]
-[ext_resource type="Texture2D" uid="uid://byjilmixdlsr2" path="res://AndrewSprite.webp" id="2_dl601"]
 [ext_resource type="Script" uid="uid://ckhsly7txwh7k" path="res://Scripts/Triggers/Exit0Loc1.cs" id="3_dl601"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_cdloi"]
-size = Vector2(189.23079, 327.6923)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kojmx"]
 size = Vector2(54, 212)
@@ -15,7 +11,7 @@ subpixel_positioning = 0
 
 [sub_resource type="LabelSettings" id="LabelSettings_kojmx"]
 font = SubResource("SystemFont_dl601")
-font_size = 100
+font_size = 120
 
 [node name="Location1" type="Node2D"]
 
@@ -24,36 +20,6 @@ top_level = true
 position = Vector2(1825, 530)
 scale = Vector2(1.004216, 1)
 
-[node name="npc0" type="Node" parent="."]
-
-[node name="Sprite2D" type="Sprite2D" parent="npc0"]
-position = Vector2(116, 541)
-scale = Vector2(0.65, 0.65)
-texture = ExtResource("2_dl601")
-
-[node name="Area2D" type="Area2D" parent="npc0"]
-position = Vector2(-98, 437)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="npc0/Area2D"]
-position = Vector2(214.5, 99.5)
-scale = Vector2(0.65, 0.65)
-shape = SubResource("RectangleShape2D_cdloi")
-
-[node name="npc1" type="Node" parent="."]
-
-[node name="Sprite2D" type="Sprite2D" parent="npc1"]
-position = Vector2(318, 223)
-scale = Vector2(0.65, 0.65)
-texture = ExtResource("2_dl601")
-
-[node name="Area2D" type="Area2D" parent="npc1"]
-position = Vector2(-942, 99)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="npc1/Area2D"]
-position = Vector2(1262, 125)
-scale = Vector2(0.65, 0.65)
-shape = SubResource("RectangleShape2D_cdloi")
-
 [node name="Area2D" type="Area2D" parent="."]
 script = ExtResource("3_dl601")
 
@@ -61,10 +27,21 @@ script = ExtResource("3_dl601")
 position = Vector2(1917, 571)
 shape = SubResource("RectangleShape2D_kojmx")
 
-[node name="Label" type="Label" parent="."]
-offset_left = 139.0
-offset_top = 740.0
-offset_right = 1812.0
-offset_bottom = 877.0
-text = "Тебя здесь быть не должно было"
+[node name="Credits" type="Label" parent="."]
+offset_left = 28.0
+offset_top = 20.0
+offset_right = 1889.0
+offset_bottom = 689.0
+text = "Никулин Андрей
+Кощеева Влада t.me/NeW_Tuts
+Астанков Олег
+Хохрин Леонид"
 label_settings = SubResource("LabelSettings_kojmx")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+build_mode = 1
+polygon = PackedVector2Array(1915, 390, 1769, 395, 1691, 471, 1700, 605, 1726, 751, 1868, 822, 1936, 822)

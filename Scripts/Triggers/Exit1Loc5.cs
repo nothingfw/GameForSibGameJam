@@ -14,7 +14,7 @@ public partial class Exit1Loc5 : Area2D
 		{
 			GD.Print("Игрок зашёл в триггер");
 			GetTree().ChangeSceneToFile("res://Scenes/Maps/Location2.tscn");
-			GameManager.PlayerSpawnPosition = new Vector2(1250, 150);
+			GameManager.PlayerSpawnPosition = new Vector2(1263, 6);
 			GameManager.CurrentScene = 2;
 		}
 	}

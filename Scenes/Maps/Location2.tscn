@@ -22,7 +22,7 @@ size = Vector2(182.5, 36.5)
 [node name="Location2" type="Node2D"]
 
 [node name="Player" parent="." groups=["player"] instance=ExtResource("2_52vma")]
-position = Vector2(97, 913)
+position = Vector2(120, 853)
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 position = Vector2(969.5, 539.64905)
@@ -60,7 +60,7 @@ polygon = PackedVector2Array(-11, 828, 305, 800, 714, 771, 746, 674, 714, 561, 4
 script = ExtResource("5_52vma")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D3"]
-position = Vector2(822, 33.5)
+position = Vector2(940, 104)
 shape = SubResource("RectangleShape2D_52vma")
 
 [node name="Area2D4" type="Area2D" parent="."]

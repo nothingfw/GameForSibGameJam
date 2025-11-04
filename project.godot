@@ -18,7 +18,6 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-Main="res://Scenes/Main.tscn"
 GameManager="*res://Scripts/GameManager.cs"
 
 [display]
