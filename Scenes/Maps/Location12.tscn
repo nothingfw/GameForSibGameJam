@@ -1,12 +1,17 @@
-[gd_scene load_steps=6 format=3 uid="uid://c6gwn7ofon0vu"]
+[gd_scene load_steps=9 format=3 uid="uid://c6gwn7ofon0vu"]
 
 [ext_resource type="Texture2D" uid="uid://cimtwfoq8cj0q" path="res://Back/Location12.jpg" id="1_vq5ty"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_74dg3"]
 [ext_resource type="Script" uid="uid://bfjbxma52ett8" path="res://Scripts/Triggers/Exit0Loc12.cs" id="3_74dg3"]
 [ext_resource type="Script" uid="uid://0im5mfrrni26" path="res://Scripts/Triggers/Exit1Loc12.cs" id="3_vq5ty"]
+[ext_resource type="Script" uid="uid://dflyydi78bihl" path="res://Scripts/Triggers/Vintic12.cs" id="5_yg0lf"]
+[ext_resource type="Texture2D" uid="uid://vwvp350tsg4c" path="res://VinticTestSprite.png" id="6_3iq2k"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vq5ty"]
 size = Vector2(208, 202.8125)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yfvfs"]
+size = Vector2(134, 88.5)
 
 [node name="Node2D" type="Node2D"]
 
@@ -52,3 +57,18 @@ script = ExtResource("3_74dg3")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
 position = Vector2(241, -11)
 shape = SubResource("RectangleShape2D_vq5ty")
+
+[node name="Vintic12" type="Node" parent="."]
+
+[node name="Area2D" type="Area2D" parent="Vintic12"]
+position = Vector2(1687, 438)
+script = ExtResource("5_yg0lf")
+
+[node name="Sprite2D" type="Sprite2D" parent="Vintic12/Area2D"]
+position = Vector2(67.5, 62.5)
+scale = Vector2(0.355, 0.355)
+texture = ExtResource("6_3iq2k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Vintic12/Area2D"]
+position = Vector2(69.5, 47.5)
+shape = SubResource("RectangleShape2D_yfvfs")
