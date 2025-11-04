@@ -47,6 +47,7 @@ public partial class npc4 : Area2D
             var dialogue = packedScene.Instantiate<Main>();
             dialogue.SetDialogues(_dialogues, _npcTextures1, _npcTextures2, _choices, _indexChoices);
             GetTree().Root.AddChild(dialogue);
+            NPCMemory.SetFlag("TalkedToNPC4", true);
         }
     }
 }

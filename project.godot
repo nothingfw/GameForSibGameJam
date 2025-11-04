@@ -19,8 +19,10 @@ config/icon="res://icon.svg"
 [autoload]
 
 GameManager="*res://Scripts/GameManager.cs"
+Main="res://Scenes/Main.tscn"
 Vintic="*res://Scripts/Vintic.cs"
 VinticCounter="*res://Scenes/VinticCounter.tscn"
+NpcMemory="*res://Scripts/NPCMemory.cs"
 
 [display]
 

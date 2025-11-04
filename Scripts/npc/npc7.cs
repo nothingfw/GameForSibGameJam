@@ -4,19 +4,33 @@ public partial class npc7 : Area2D
 {
     [Export] private Texture2D[] _npcTextures1;
     [Export] private Texture2D[] _npcTextures2;
-    private int[] _indexChoices = {0};
+    private int[] _indexChoices = null;
     private bool _playerInRange;
-    private string[] _dialogues =
-    {
-        "щ-щ-щ-щ-щ", "щщ...", "Щ!"
-    };
-    private string[] _choices =
-    {
-        "щ?", "ЩЩЩ!!!"
-    };
+
+    private string[] _dialogues;
+    private string[] _choices = null;
 
     public override void _Ready()
     {
+        if (NPCMemory.GetFlag("TalkedToNPC4"))
+        {
+            _dialogues = new string[]
+            {
+                "щ-щ-щ-щ-щ",
+                "щщ...",
+                "Щ!"
+            };
+        }
+        else
+        {
+            _dialogues = new string[]
+            {
+                "1",
+                "2",
+                "3"
+            };
+        }
+
         BodyEntered += OnBodyEntered;
         BodyExited += OnBodyExited;
     }
@@ -41,7 +55,7 @@ public partial class npc7 : Area2D
 
     public override void _Process(double delta)
     {
-        if (_playerInRange && Input.IsActionJustPressed("interact") && Main.IsDialogActive == false)
+        if (_playerInRange && Input.IsActionJustPressed("interact") && !Main.IsDialogActive)
         {
             var packedScene = ResourceLoader.Load<PackedScene>("res://Scenes/Main.tscn");
             var dialogue = packedScene.Instantiate<Main>();
