@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://bvdy1jirpucwb"]
 
-[ext_resource type="Texture2D" uid="uid://bn5ml75454frl" path="res://Back/Location14.png" id="1_ekqne"]
+[ext_resource type="Texture2D" uid="uid://bdlk11p78mplo" path="res://Back/Location14.jpg" id="1_ai5cp"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_qxv5u"]
 [ext_resource type="Script" uid="uid://bdcqdd3j7xw0o" path="res://Scripts/Triggers/Exit1Loc14.cs" id="3_ai5cp"]
 [ext_resource type="Script" uid="uid://beclvypyh4l34" path="res://Scripts/Triggers/Exit0Loc14.cs" id="3_qxv5u"]
@@ -11,8 +11,9 @@ size = Vector2(208, 202.8125)
 [node name="Location14" type="Node2D"]
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(959, 540)
-texture = ExtResource("1_ekqne")
+position = Vector2(960, 546)
+scale = Vector2(1.4921875, 1.4805557)
+texture = ExtResource("1_ai5cp")
 
 [node name="Player" parent="." groups=["player"] instance=ExtResource("2_qxv5u")]
 position = Vector2(155, 427)
@@ -23,7 +24,7 @@ collision_mask = 2
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
 build_mode = 1
-polygon = PackedVector2Array(0, 217, -4, 830, 222, 869, 276, 446, 309, 367, 354, 406, 409, 591, 539, 1084, 703, 1074, 785, 573, 939, 583, 1040, 762, 1058, 1002, 1377, 1029, 1448, 721, 1477, 291, 1582, 322, 1703, 298, 1771, 312, 1796, 363, 1804, 474, 1769, 700, 1913, 801, 1913, 248, 1635, 199, 1360, -4, 1297, 936, 1145, 786, 1144, 501, 1136, 318, 1292, 275, 1297, -8, 1208, -4, 1233, 187, 1175, 197, 1130, 47, 1017, 125, 1013, 166, 908, 191, 890, -4, 703, 0, 703, 156, 793, 252, 1029, 275, 1021, 437, 676, 369, 629, 577, 592, 359, 483, -8, 224, 0, 239, 152, 204, 240, 156, 248, 122, 183, 54, 168)
+polygon = PackedVector2Array(0, 217, -4, 830, 374, 763, 343, 690, 404, 610, 364, 457, 428, 447, 494, 563, 551, 659, 546, 773, 635, 810, 690, 893, 850, 926, 962, 725, 965, 590, 1112, 569, 1240, 678, 1273, 836, 1278, 995, 1377, 1029, 1607, 912, 1546, 574, 1586, 398, 1673, 431, 1746, 416, 1765, 511, 1779, 589, 1781, 763, 1913, 801, 1913, 248, 1635, 199, 1442, 105, 1439, 261, 1437, 636, 1423, 723, 1267, 530, 1296, 416, 1341, 221, 1293, 124, 1244, 155, 1206, 207, 1133, 202, 1043, 65, 999, 154, 900, 166, 870, 49, 774, 38, 870, 223, 965, 264, 1067, 266, 1138, 336, 1105, 409, 1021, 437, 882, 380, 745, 552, 670, 518, 657, 337, 546, 44, 379, 69, 319, 152, 250, 308, 140, 278, 82, 274, 3, 375)
 
 [node name="Area2D" type="Area2D" parent="."]
 position = Vector2(330, 21)

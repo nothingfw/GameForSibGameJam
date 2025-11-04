@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://d24bks5vrhdqg"]
 
-[ext_resource type="Texture2D" uid="uid://s4ecnhg366f2" path="res://Back/Location7.png" id="1_gy321"]
+[ext_resource type="Texture2D" uid="uid://drb3pk8rya0rv" path="res://Back/Location7.jpg" id="1_k30no"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_wl2vu"]
 [ext_resource type="Script" uid="uid://cuni2kw3q7r5q" path="res://Scripts/Triggers/Exit0Loc7.cs" id="3_wl2vu"]
 [ext_resource type="Script" uid="uid://dt3udfip30tsu" path="res://Scripts/Triggers/Exit1Loc7.cs" id="4_k30no"]
@@ -11,8 +11,9 @@ size = Vector2(124, 238.5)
 [node name="Location7" type="Node2D"]
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(959, 540)
-texture = ExtResource("1_gy321")
+position = Vector2(963.5, 543.5)
+scale = Vector2(1.4976562, 1.4819443)
+texture = ExtResource("1_k30no")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="."]
 collision_layer = 2
@@ -21,10 +22,10 @@ collision_mask = 2
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
 position = Vector2(13, 7)
 build_mode = 1
-polygon = PackedVector2Array(191, 5, 219, 177, 281, 299, 329.0639, 329.33533, 403, 376, 571, 407, 623.6385, 406.6012, 691.4551, 406.08746, 768.6184, 405.50293, 1099, 403, 1545, 98, 1561, 81, 1864, 28, 1893, 263, 1724, 258, 1454, 391, 1453, 409, 1622, 453, 1753, 527, 1839, 607, 1913, 716, 1917, 1070, 1789, 1077, 1572, 957, 1353, 915, 1133, 917, 719, 948, 382, 944, 217, 905, 67, 813, 12.044373, 745.2464, -6, 723, -2, 19)
+polygon = PackedVector2Array(57, 3, 279, 1, 373, 18, 359, 88, 444, 135, 562, 251, 710, 286, 769, 348, 1007, 371, 1260, 293, 1547, 173, 1632, 119, 1783, 138, 1849, 253, 1774, 324, 1625, 355, 1454, 391, 1448, 555, 1625, 586, 1764, 711, 1861, 763, 1917, 848, 1917, 1070, 1649, 1067, 1602, 907, 1477, 784, 1179, 718, 915, 779, 581, 704, 357, 675, 347, 605, 196, 569, -2, 416, -2, 19)
 
 [node name="Player" parent="." groups=["player"] instance=ExtResource("2_wl2vu")]
-position = Vector2(245, 568)
+position = Vector2(250, 361)
 
 [node name="Area2D" type="Area2D" parent="."]
 position = Vector2(17, 17)
