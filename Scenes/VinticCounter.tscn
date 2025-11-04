@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=3 uid="uid://cao4t12sdpeb4"]
+[gd_scene load_steps=3 format=3 uid="uid://d3abn3s2fcgxt"]
 
 [ext_resource type="Script" uid="uid://dslpp7abqdncq" path="res://Scripts/VinticCounter.cs" id="1_c52a4"]
 
@@ -12,8 +12,10 @@ z_index = 10
 
 [node name="Label" type="Label" parent="."]
 custom_minimum_size = Vector2(100, 20)
-offset_right = 722.0
+offset_left = 1448.0001
+offset_right = 2170.0
 offset_bottom = 197.0
+scale = Vector2(0.6579991, 0.5694539)
 text = "Винтик 0/6"
 label_settings = SubResource("LabelSettings_dc002")
 script = ExtResource("1_c52a4")

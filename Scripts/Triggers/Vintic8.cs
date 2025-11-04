@@ -2,7 +2,8 @@ using Godot;
 
 public partial class Vintic8 : Area2D
 {
-	[Export] private Texture2D[] _npcTextures;
+	[Export] private Texture2D[] _npcTextures1;
+	[Export] private Texture2D[] _npcTextures2;
 	private int[] _indexChoices = null;
 	private bool _playerInRange;
 	private string[] _dialogues =
@@ -55,7 +56,7 @@ public partial class Vintic8 : Area2D
 			// Создаем диалог
 			var packedScene = ResourceLoader.Load<PackedScene>("res://Scenes/Main.tscn");
 			var dialogue = packedScene.Instantiate<Main>();
-			dialogue.SetDialogues(_dialogues, _npcTextures, _choices, _indexChoices);
+			dialogue.SetDialogues(_dialogues, _npcTextures1, _npcTextures2, _choices, _indexChoices);
 			GetTree().Root.AddChild(dialogue);
 			
 			// Убираем подсказку и удаляем винтик
