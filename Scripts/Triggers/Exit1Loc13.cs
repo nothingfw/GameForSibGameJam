@@ -13,9 +13,9 @@ public partial class Exit1Loc13 : Area2D
 		if (body.IsInGroup("player"))
 		{
 			GD.Print("Игрок зашёл в триггер");
-			GetTree().ChangeSceneToFile("res://Scenes/Maps/Location13.tscn");
+			GetTree().ChangeSceneToFile("res://Scenes/Maps/Location12.tscn");
 			GameManager.PlayerSpawnPosition = new Vector2(1200, 900);
-			GameManager.CurrentScene = 13;
+			GameManager.CurrentScene = 12;
 		}
 	}
 }

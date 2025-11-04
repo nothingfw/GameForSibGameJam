@@ -12,6 +12,7 @@ size = Vector2(333.5, 66)
 size = Vector2(64.3125, 333.625)
 
 [node name="Location13" type="Node2D"]
+position = Vector2(-2, -19)
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 position = Vector2(-2, -2)
@@ -27,15 +28,16 @@ collision_mask = 2
 build_mode = 1
 polygon = PackedVector2Array(-3, 737, 177, 817, 271, 785, 312, 776, 646, 625, 688, 573, 668, 501, 661, 458, 658, 410, 1770, 391, 1817, 376, 1885, 384, 1914, 401, 1921, 1076, -1, 1076)
 
-[node name="Player" parent="." instance=ExtResource("2_xpsug")]
-position = Vector2(803.00024, 663)
+[node name="Player" parent="." groups=["player"] instance=ExtResource("2_xpsug")]
+position = Vector2(786, 682)
 scale = Vector2(1.5277828, 1.6145847)
 
 [node name="Area2D" type="Area2D" parent="."]
+position = Vector2(-5, -28)
 script = ExtResource("3_xpsug")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
-position = Vector2(834.25, 1083)
+position = Vector2(855, 1059)
 shape = SubResource("RectangleShape2D_ysqlt")
 
 [node name="Area2D2" type="Area2D" parent="."]
@@ -43,5 +45,5 @@ position = Vector2(565, -41)
 script = ExtResource("4_ysqlt")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
-position = Vector2(1354, 704)
+position = Vector2(1282, 755)
 shape = SubResource("RectangleShape2D_58ibb")

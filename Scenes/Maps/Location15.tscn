@@ -14,8 +14,8 @@ scale = Vector2(1.5, 1.5)
 texture = ExtResource("1_mspuc")
 centered = false
 
-[node name="Player" parent="." instance=ExtResource("2_qdnac")]
-position = Vector2(272, 769.00006)
+[node name="Player" parent="." groups=["player"] instance=ExtResource("2_qdnac")]
+position = Vector2(438, 759)
 scale = Vector2(1.9173685, 2.2313855)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="."]
