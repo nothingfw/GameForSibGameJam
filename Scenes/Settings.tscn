@@ -1,0 +1,29 @@
+[gd_scene load_steps=2 format=3 uid="uid://dbkmfvnnhdnyt"]
+
+[ext_resource type="Script" uid="uid://ckkv7qtcronko" path="res://Scripts/Triggers/MusicSlider.cs" id="1_4hxq3"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Settings" type="CanvasLayer" parent="."]
+
+[node name="Control" type="Control" parent="Settings"]
+z_index = 1
+layout_mode = 3
+anchors_preset = 0
+offset_right = 45.0
+offset_bottom = 149.0
+
+[node name="Panel" type="Panel" parent="Settings/Control"]
+layout_mode = 0
+offset_left = 315.0
+offset_top = 34.0
+offset_right = 773.0
+offset_bottom = 106.0
+
+[node name="MusicSlider" type="HSlider" parent="Settings/Control"]
+layout_mode = 0
+offset_left = 322.0
+offset_top = 6.0
+offset_right = 730.0
+offset_bottom = 131.0
+script = ExtResource("1_4hxq3")
