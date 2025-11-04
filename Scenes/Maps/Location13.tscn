@@ -66,7 +66,7 @@ texture = ExtResource("5_58ibb")
 position = Vector2(-856, 623.2794)
 scale = Vector2(1.0004036, 1.006087)
 script = ExtResource("6_fh0qw")
-_npcTextures1 = Array[Texture2D]([ExtResource("5_58ibb"), ExtResource("5_58ibb"), ExtResource("5_58ibb"), ExtResource("5_58ibb")])
+_npcTextures1 = Array[Texture2D]([ExtResource("5_58ibb")])
 _npcTextures2 = Array[Texture2D]([ExtResource("7_7cx70"), ExtResource("7_7cx70"), ExtResource("7_7cx70"), ExtResource("7_7cx70")])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="npc1/Area2D"]

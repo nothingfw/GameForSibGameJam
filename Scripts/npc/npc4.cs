@@ -4,19 +4,35 @@ public partial class npc4 : Area2D
 {
     [Export] private Texture2D[] _npcTextures1;
     [Export] private Texture2D[] _npcTextures2;
-    private int[] _indexChoices = {0};
+    private int[] _indexChoices = {0, 1, 2};
     private bool _playerInRange;
-    private string[] _dialogues =
-    {
-        "щ-щ-щ-щ-щ", "щщ...", "Щ!"
-    };
-    private string[] _choices =
-    {
-        "щ?", "ЩЩЩ!!!"
-    };
-
+    private string[] _dialogues;
+    private string[] _choices;
     public override void _Ready()
     {
+        if (NPCMemory.GetFlag("TalkedToNPC1"))
+        {
+            _dialogues = new string[]
+            {
+                " ", "щщщЩщ👋", " "
+            };
+            _choices = new string[]
+            {
+                "ЩщЩщщЩ👋", "ЩщЩщщЩ👋"
+            };
+            _indexChoices = new int[] {0};
+        }
+        else
+        {
+            _dialogues = new string[]
+            {
+                " ", "щщЩщщЩ!!", "ЩщЩ", " "
+            };
+            _choices = new string[]
+            {
+                "привет бабуля👋👋", " ", "*что здесь происходит?*",  "что ты говоришь?", "ладно.. Пойду прогуляюсь...", " "
+            };
+        }
         BodyEntered += OnBodyEntered;
         BodyExited += OnBodyExited;
     }

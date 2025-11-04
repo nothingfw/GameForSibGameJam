@@ -1,4 +1,4 @@
-[gd_scene load_steps=19 format=3 uid="uid://gkfpylo8x0oj"]
+[gd_scene load_steps=21 format=3 uid="uid://gkfpylo8x0oj"]
 
 [ext_resource type="Script" uid="uid://dugt76psstdnk" path="res://Location10.cs" id="1_gr38e"]
 [ext_resource type="Texture2D" uid="uid://dchvqxcd83wvd" path="res://Back/Location10.jpg" id="2_61uoe"]
@@ -12,7 +12,9 @@
 [ext_resource type="Texture2D" uid="uid://d0hnpyuk847lt" path="res://Back/Location10Sprite1.png" id="7_bjqn2"]
 [ext_resource type="Texture2D" uid="uid://dx0ikpi4iomoo" path="res://Back/Location10Sprite2.png" id="8_if1k6"]
 [ext_resource type="Texture2D" uid="uid://1r68daos3e3c" path="res://Back/Location10Sprite3.png" id="9_uinei"]
+[ext_resource type="Script" uid="uid://85fm60qds43r" path="res://Scenes/Maps/npc6.cs" id="13_i4r3f"]
 [ext_resource type="Texture2D" uid="uid://cthuewtnhafb5" path="res://Back/npc6.png" id="13_uinei"]
+[ext_resource type="Script" uid="uid://cmkoqmvhxkb6x" path="res://Scenes/Maps/npc5.cs" id="14_3oei6"]
 [ext_resource type="Texture2D" uid="uid://duk3u1of1kwxa" path="res://Back/npc5.png" id="14_l2x5f"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ui1uc"]
@@ -131,6 +133,8 @@ offset = Vector2(0, -60)
 [node name="Area2D" type="Area2D" parent="npc1"]
 position = Vector2(-299, 515.99994)
 scale = Vector2(1.1585493, 1.1612191)
+script = ExtResource("13_i4r3f")
+_npcTextures1 = Array[Texture2D]([ExtResource("13_uinei")])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="npc1/Area2D"]
 position = Vector2(1677.0974, 190.31725)
@@ -142,6 +146,8 @@ shape = SubResource("RectangleShape2D_i4r3f")
 [node name="Area2D" type="Area2D" parent="npc2"]
 position = Vector2(38, 749.0278)
 scale = Vector2(1.1585493, 1.1612191)
+script = ExtResource("14_3oei6")
+_npcTextures1 = Array[Texture2D]([ExtResource("14_l2x5f")])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="npc2/Area2D"]
 position = Vector2(1091, 42.200012)

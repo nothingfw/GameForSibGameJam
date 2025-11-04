@@ -48,7 +48,6 @@ public partial class Main : Node2D
 
         _choiceButton0.Pressed += () => OnChoiceSelected(0);
         _choiceButton1.Pressed += () => OnChoiceSelected(1);
-
         ShowDialogue();
     }
 
@@ -80,7 +79,7 @@ public partial class Main : Node2D
             }
 
             _currentIndex++;
-            _currentIndexTexture++;
+            // _currentIndexTexture++;
             if (_currentIndex < _dialogues.Length)
                 ShowDialogue();
             else
@@ -125,7 +124,7 @@ public partial class Main : Node2D
             ? _choices[_currentChoiceIndex * 2]
             : _choices[_currentChoiceIndex * 2 + 1];
 
-        _currentIndexTexture++;
+        // _currentIndexTexture++;
 
         _name.Text = "Главный герой";
         _dialogueLabel.Text = _selectedChoiceText;

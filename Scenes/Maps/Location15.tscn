@@ -57,7 +57,7 @@ shape = SubResource("RectangleShape2D_mspuc")
 position = Vector2(-132, 766.0278)
 scale = Vector2(1.1585493, 1.1612191)
 script = ExtResource("6_egvda")
-_npcTextures1 = Array[Texture2D]([ExtResource("4_7pmda"), ExtResource("4_7pmda"), ExtResource("4_7pmda"), ExtResource("4_7pmda")])
+_npcTextures1 = Array[Texture2D]([ExtResource("4_7pmda")])
 _npcTextures2 = Array[Texture2D]([ExtResource("7_qtgf3"), ExtResource("7_qtgf3"), ExtResource("7_qtgf3"), ExtResource("7_qtgf3")])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="npc1/Area2D"]

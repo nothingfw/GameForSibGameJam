@@ -1,4 +1,4 @@
-[gd_scene load_steps=21 format=3 uid="uid://cdbc8m1ic00qn"]
+[gd_scene load_steps=20 format=3 uid="uid://cdbc8m1ic00qn"]
 
 [ext_resource type="Script" uid="uid://p5pcifej2yno" path="res://Scripts/Location0.cs" id="1_w78ii"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_30nde"]
@@ -7,7 +7,6 @@
 [ext_resource type="Texture2D" uid="uid://nl2qyuusxspk" path="res://Back/npc4.png" id="4_nqsp5"]
 [ext_resource type="Script" uid="uid://du30tr60y235r" path="res://Scripts/npc/npc4.cs" id="5_nqsp5"]
 [ext_resource type="Texture2D" uid="uid://bk3pwy0xxnc4i" path="res://ChibiSpriteShadow.png" id="6_arphy"]
-[ext_resource type="Texture2D" uid="uid://dt4txcslwww68" path="res://ChibiSprite.png" id="7_3l1qn"]
 [ext_resource type="Script" uid="uid://brh7lp32n7a56" path="res://Scripts/Triggers/Exit1Loc0.cs" id="12_4ifpw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_m4o1c"]
@@ -78,8 +77,8 @@ texture = ExtResource("2_nqsp5")
 [node name="Area2D" type="Area2D" parent="npc1"]
 position = Vector2(-322, 500.8)
 script = ExtResource("5_nqsp5")
-_npcTextures1 = Array[Texture2D]([ExtResource("4_nqsp5"), ExtResource("4_nqsp5"), ExtResource("4_nqsp5"), ExtResource("4_nqsp5")])
-_npcTextures2 = Array[Texture2D]([ExtResource("6_arphy"), ExtResource("7_3l1qn"), ExtResource("7_3l1qn"), ExtResource("7_3l1qn")])
+_npcTextures1 = Array[Texture2D]([ExtResource("4_nqsp5")])
+_npcTextures2 = Array[Texture2D]([ExtResource("6_arphy")])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="npc1/Area2D"]
 position = Vector2(1091, 42.200012)

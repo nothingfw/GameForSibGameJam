@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://b1ukgpqwjhv3g"]
+[gd_scene load_steps=12 format=3 uid="uid://b1ukgpqwjhv3g"]
 
 [ext_resource type="Script" uid="uid://b5hpimqelp2pc" path="res://Scripts/Location4.cs" id="1_j575n"]
 [ext_resource type="Texture2D" uid="uid://dqjsjn5ehw6a3" path="res://Back/Location4.jpg" id="1_mqfjy"]
@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://b3ratoliq6p8t" path="res://Back/Location4Pugalo.png" id="4_gx2sj"]
 [ext_resource type="Script" uid="uid://b551tkphrc1ff" path="res://Scripts/Triggers/Exit1Loc4.cs" id="6_1g7m2"]
 [ext_resource type="Texture2D" uid="uid://5aclgrm57bom" path="res://Back/npc3.png" id="7_m1rjq"]
+[ext_resource type="Script" uid="uid://dycokbdmhxn25" path="res://Scenes/Maps/npc3.cs" id="8_mrc3g"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gx2sj"]
 size = Vector2(38, 171)
@@ -76,6 +77,8 @@ shape = SubResource("RectangleShape2D_m1rjq")
 [node name="Area2D" type="Area2D" parent="npc1"]
 position = Vector2(-299, 515.99994)
 scale = Vector2(1.1585493, 1.1612191)
+script = ExtResource("8_mrc3g")
+_npcTextures1 = Array[Texture2D]([ExtResource("7_m1rjq")])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="npc1/Area2D"]
 position = Vector2(1091, 42.200012)

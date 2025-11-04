@@ -8,7 +8,6 @@ public partial class NPCMemory : Node
     {
         DialogueFlags[key] = value;
     }
-
     public static bool GetFlag(string key)
     {
         return DialogueFlags.ContainsKey(key) && DialogueFlags[key];

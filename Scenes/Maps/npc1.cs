@@ -4,19 +4,28 @@ public partial class npc1 : Area2D
 {
 	[Export] private Texture2D[] _npcTextures1;
 	[Export] private Texture2D[] _npcTextures2;
-	private int[] _indexChoices = {0};
+	private int[] _indexChoices = {0,1,2,3,4};
 	private bool _playerInRange;
-	private string[] _dialogues =
-	{
-		"щ-щ-щ-щ-щ", "щщ...", "Щ!"
-	};
-	private string[] _choices =
-	{
-		"щ?", "ЩЩЩ!!!"
-	};
+	private string[] _dialogues;
+	private string[] _choices;
 
 	public override void _Ready()
 	{
+			_dialogues = new string[]
+			{
+				" ", " ",
+				"ты принес винтики?", "тогда открою тебе правду... Во всех этих словах нет смысла!",
+				"да", " "
+			};
+			_choices = new string[]
+			{
+				"здравствуйте", "здравствуйте",
+				"вы можете объяснить что тут происходит?", "что происходит?",
+				"да, у меня есть все!", "да!",
+				"ЧТО???", "вы все просто прикалывались??",
+				"ЩщщЩщЩЩЩЩЩЩЩЩщщщ!!!!!!!!! 🤬", "ЩщщЩщЩЩЩЩЩЩЩЩщщщ!!!!!!!!! 🤬"
+			};
+		
 		BodyEntered += OnBodyEntered;
 		BodyExited += OnBodyExited;
 	}
@@ -43,22 +52,20 @@ public partial class npc1 : Area2D
 	{
 		if (_playerInRange && Input.IsActionJustPressed("interact") && Main.IsDialogActive == false)
 		{
-			// Проверяем количество собранных винтиков
 			int vinticCount = GetVinticCount();
 			
 			if (vinticCount < 6)
 			{
-				// Показываем сообщение, что нужно больше винтиков
 				GD.Print($"Нужно больше винтиков! Сейчас: {vinticCount}/6");
 				ShowNeedMoreVinticsMessage();
 				return;
 			}
 			
-			// Если винтиков достаточно - запускаем диалог
 			var packedScene = ResourceLoader.Load<PackedScene>("res://Scenes/Main.tscn");
 			var dialogue = packedScene.Instantiate<Main>();
 			dialogue.SetDialogues(_dialogues, _npcTextures1, _npcTextures2, _choices, _indexChoices);
 			GetTree().Root.AddChild(dialogue);
+			NPCMemory.SetFlag("TalkedToNPC1", true);
 		}
 	}
 
@@ -76,7 +83,6 @@ public partial class npc1 : Area2D
 
 	private void ShowNeedMoreVinticsMessage()
 	{
-		// Можно показать всплывающее сообщение
 		var message = new Label();
 		message.Text = $"Нужно больше винтиков! ({GetVinticCount()}/6)";
 		message.Position = new Vector2(100, 100);
@@ -84,7 +90,6 @@ public partial class npc1 : Area2D
 		
 		GetTree().Root.AddChild(message);
 		
-		// Автоматически удаляем сообщение через 2 секунды
 		var timer = new Timer();
 		timer.WaitTime = 2.0f;
 		timer.OneShot = true;
