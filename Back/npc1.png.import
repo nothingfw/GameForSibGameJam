@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dvr5yg7kb84dl"
-path="res://.godot/imported/B_biteself-BUST-.webp-aa36338498a335888f0c3a973b866e6c.ctex"
+uid="uid://bllgwmimgtlem"
+path="res://.godot/imported/npc1.png-146513e41acdc96f0425ddc719e65218.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://B_biteself-BUST-.webp"
-dest_files=["res://.godot/imported/B_biteself-BUST-.webp-aa36338498a335888f0c3a973b866e6c.ctex"]
+source_file="res://Back/npc1.png"
+dest_files=["res://.godot/imported/npc1.png-146513e41acdc96f0425ddc719e65218.ctex"]
 
 [params]
 

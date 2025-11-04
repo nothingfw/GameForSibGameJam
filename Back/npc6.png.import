@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dlg221pfw6r4k"
-path="res://.godot/imported/B_awkward-BUST-.webp-7a4b924e0a722c4d72383313120519b2.ctex"
+uid="uid://cthuewtnhafb5"
+path="res://.godot/imported/npc6.png-375923f498d456fc18938720928f00a9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://B_awkward-BUST-.webp"
-dest_files=["res://.godot/imported/B_awkward-BUST-.webp-7a4b924e0a722c4d72383313120519b2.ctex"]
+source_file="res://Back/npc6.png"
+dest_files=["res://.godot/imported/npc6.png-375923f498d456fc18938720928f00a9.ctex"]
 
 [params]
 

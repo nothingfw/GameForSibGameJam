@@ -1,16 +1,11 @@
-[gd_scene load_steps=24 format=3 uid="uid://cdbc8m1ic00qn"]
+[gd_scene load_steps=19 format=3 uid="uid://cdbc8m1ic00qn"]
 
 [ext_resource type="Script" uid="uid://p5pcifej2yno" path="res://Scripts/Location0.cs" id="1_w78ii"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_30nde"]
 [ext_resource type="Texture2D" uid="uid://cwi21vq5ahb3e" path="res://Back/Location0.jpg" id="2_nqsp5"]
-[ext_resource type="Texture2D" uid="uid://byjilmixdlsr2" path="res://AndrewSprite.webp" id="3_b7xbr"]
 [ext_resource type="Script" uid="uid://c31pgi1xtt01a" path="res://Scripts/Triggers/Exit0Loc0.cs" id="4_30nde"]
-[ext_resource type="Script" uid="uid://bvl0ifrg1cg1q" path="res://Scripts/Triggers/npc0Loc0.cs" id="4_b7xbr"]
-[ext_resource type="Script" uid="uid://du30tr60y235r" path="res://Scripts/Triggers/npc1Loc0.cs" id="5_oj4lq"]
-[ext_resource type="Texture2D" uid="uid://dlg221pfw6r4k" path="res://B_awkward-BUST-.webp" id="6_arphy"]
-[ext_resource type="Texture2D" uid="uid://dvr5yg7kb84dl" path="res://B_biteself-BUST-.webp" id="8_3l1qn"]
-[ext_resource type="Texture2D" uid="uid://b1vtgs0dnvndu" path="res://B_content-BUST-.webp" id="9_0lq2f"]
-[ext_resource type="Texture2D" uid="uid://bcg0bwfx2pvyg" path="res://B_ohshit-BUST-.webp" id="10_4ifpw"]
+[ext_resource type="Texture2D" uid="uid://dv2ejcme1okhq" path="res://Back/npc4.png" id="4_nqsp5"]
+[ext_resource type="Script" uid="uid://du30tr60y235r" path="res://Scripts/npc/npc1Loc0.cs" id="5_nqsp5"]
 [ext_resource type="Script" uid="uid://brh7lp32n7a56" path="res://Scripts/Triggers/Exit1Loc0.cs" id="12_4ifpw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_m4o1c"]
@@ -63,40 +58,24 @@ scale = Vector2(1.5, 1.5)
 texture = ExtResource("2_nqsp5")
 
 [node name="Player" parent="." groups=["player"] instance=ExtResource("2_30nde")]
-position = Vector2(1818, 637)
+position = Vector2(1787, 649.00006)
+scale = Vector2(1.6581124, 1.5500033)
 up_direction = Vector2(0, 1)
-
-[node name="npc0" type="Node" parent="."]
-
-[node name="Sprite2D" type="Sprite2D" parent="npc0"]
-position = Vector2(786, 382.00003)
-scale = Vector2(0.65, 0.65)
-texture = ExtResource("3_b7xbr")
-
-[node name="Area2D" type="Area2D" parent="npc0"]
-position = Vector2(568, 283)
-script = ExtResource("4_b7xbr")
-_npcTextures = Array[Texture2D]([ExtResource("6_arphy"), ExtResource("6_arphy"), ExtResource("6_arphy")])
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="npc0/Area2D"]
-position = Vector2(215.25, 103)
-scale = Vector2(0.75, 0.75)
-shape = SubResource("RectangleShape2D_m4o1c")
 
 [node name="npc1" type="Node" parent="."]
 
 [node name="Sprite2D" type="Sprite2D" parent="npc1"]
-position = Vector2(380, 723)
-scale = Vector2(0.65, 0.65)
-texture = ExtResource("3_b7xbr")
+position = Vector2(777, 488)
+scale = Vector2(0.28972223, 0.29494447)
+texture = ExtResource("4_nqsp5")
 
 [node name="Area2D" type="Area2D" parent="npc1"]
-position = Vector2(-626, 659)
-script = ExtResource("5_oj4lq")
-_npcTextures = Array[Texture2D]([ExtResource("8_3l1qn"), ExtResource("9_0lq2f"), ExtResource("6_arphy"), ExtResource("10_4ifpw")])
+position = Vector2(-322, 500.8)
+script = ExtResource("5_nqsp5")
+_npcTextures = Array[Texture2D]([ExtResource("4_nqsp5"), ExtResource("4_nqsp5"), ExtResource("4_nqsp5"), ExtResource("4_nqsp5")])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="npc1/Area2D"]
-position = Vector2(1006, 61)
+position = Vector2(1091, 42.200012)
 scale = Vector2(0.75, 0.75)
 shape = SubResource("RectangleShape2D_m4o1c")
 
