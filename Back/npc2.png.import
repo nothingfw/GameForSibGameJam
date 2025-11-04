@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://byjilmixdlsr2"
-path="res://.godot/imported/AndrewSprite.webp-071b92d066349ca1f27216c222aa4c43.ctex"
+uid="uid://6no87cpv5peg"
+path="res://.godot/imported/npc2.png-3e5c85bc15f3ec328341776075959372.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://AndrewSprite.webp"
-dest_files=["res://.godot/imported/AndrewSprite.webp-071b92d066349ca1f27216c222aa4c43.ctex"]
+source_file="res://Back/npc2.png"
+dest_files=["res://.godot/imported/npc2.png-3e5c85bc15f3ec328341776075959372.ctex"]
 
 [params]
 
