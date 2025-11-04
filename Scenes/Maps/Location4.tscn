@@ -1,13 +1,17 @@
-[gd_scene load_steps=7 format=3 uid="uid://b1ukgpqwjhv3g"]
+[gd_scene load_steps=9 format=3 uid="uid://b1ukgpqwjhv3g"]
 
 [ext_resource type="Script" uid="uid://b5hpimqelp2pc" path="res://Scripts/Location4.cs" id="1_j575n"]
 [ext_resource type="Texture2D" uid="uid://dqjsjn5ehw6a3" path="res://Back/Location4.jpg" id="1_mqfjy"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_b3se4"]
 [ext_resource type="Script" uid="uid://bf4lok3brvqmk" path="res://Scripts/Triggers/Exit0Loc4.cs" id="3_b3se4"]
-[ext_resource type="Texture2D" uid="uid://7dfg8nn4rh1u" path="res://Back/Location4Pugalo.png" id="4_gx2sj"]
+[ext_resource type="Texture2D" uid="uid://b3ratoliq6p8t" path="res://Back/Location4Pugalo.png" id="4_gx2sj"]
+[ext_resource type="Script" uid="uid://b551tkphrc1ff" path="res://Scripts/Triggers/Exit1Loc4.cs" id="6_1g7m2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gx2sj"]
 size = Vector2(38, 171)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m1rjq"]
+size = Vector2(67.66089, 178.88452)
 
 [node name="Location4" type="Node2D"]
 y_sort_enabled = true
@@ -45,3 +49,11 @@ position = Vector2(1325, 542)
 scale = Vector2(1.4933773, 1.4963505)
 texture = ExtResource("4_gx2sj")
 offset = Vector2(0, -50)
+
+[node name="Area2D2" type="Area2D" parent="."]
+position = Vector2(1797.3391, 898.1155)
+script = ExtResource("6_1g7m2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(79.66089, 88.88452)
+shape = SubResource("RectangleShape2D_m1rjq")

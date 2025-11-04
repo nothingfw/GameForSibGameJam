@@ -1,4 +1,4 @@
-﻿using Godot;
+using Godot;
 using System;
 
 public partial class Exit2Loc6 : Area2D
@@ -14,7 +14,7 @@ public partial class Exit2Loc6 : Area2D
 		{
 			GD.Print("Игрок зашёл в триггер");
 			GetTree().ChangeSceneToFile("res://Scenes/Maps/Location8.tscn");
-			GameManager.PlayerSpawnPosition = new Vector2(1823, 951);
+			GameManager.PlayerSpawnPosition = new Vector2(0, 0);
 			GameManager.CurrentScene = 8;
 		}
 	}

@@ -1,7 +1,7 @@
 using Godot;
 using System;
 
-public partial class Exi1Loc5 : Area2D
+public partial class Exit1Loc5 : Area2D
 {
 	public override void _Ready()
 	{
@@ -13,9 +13,9 @@ public partial class Exi1Loc5 : Area2D
 		if (body.IsInGroup("player"))
 		{
 			GD.Print("Игрок зашёл в триггер");
-			GetTree().ChangeSceneToFile("res://Scenes/Maps/Location4.tscn");
-			GameManager.PlayerSpawnPosition = new Vector2(1650, 915);
-			GameManager.CurrentScene = 4;
+			GetTree().ChangeSceneToFile("res://Scenes/Maps/Location2.tscn");
+			GameManager.PlayerSpawnPosition = new Vector2(1250, 150);
+			GameManager.CurrentScene = 2;
 		}
 	}
 }

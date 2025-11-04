@@ -1,10 +1,11 @@
-[gd_scene load_steps=4 format=3 uid="uid://6x43chahtfky"]
+[gd_scene load_steps=5 format=3 uid="uid://6x43chahtfky"]
 
 [ext_resource type="Texture2D" uid="uid://6x64irmidv5d" path="res://Back/Location15.jpg" id="1_mspuc"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_qdnac"]
+[ext_resource type="Script" uid="uid://bci4yopflkysr" path="res://Scripts/Triggers/Exit0Loc15.cs" id="3_qdnac"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mspuc"]
-size = Vector2(65, 385)
+size = Vector2(160.5, 385)
 
 [node name="Location15" type="Node2D"]
 
@@ -14,7 +15,7 @@ texture = ExtResource("1_mspuc")
 centered = false
 
 [node name="Player" parent="." instance=ExtResource("2_qdnac")]
-position = Vector2(241, 779.00006)
+position = Vector2(272, 769.00006)
 scale = Vector2(1.9173685, 2.2313855)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="."]
@@ -22,11 +23,14 @@ collision_layer = 2
 collision_mask = 2
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+visible = false
+position = Vector2(2, -7)
 build_mode = 1
 polygon = PackedVector2Array(-1, 689, 219, 663, 461, 649, 643, 539, 754, 373, 1031, 547, 1078, 564, 1198, 467, 1331, 409, 1430, 389, 1539, 389, 1634, 407, 1727, 450, 1812, 512, 1922, 444, 1920, 720, 1860, 665, 1889, 604, 1816, 578, 1721, 560, 1596, 563, 1494, 600, 1427, 639, 1362, 681, 1313, 735, 1303, 756, 1378, 700, 1427, 741, 1463, 785, 1472, 796, 1310, 930, 1319, 954, 1345, 965, 1398, 932, 1470, 934, 1522, 954, 1550, 942, 1587, 985, 1616, 1075, -1, 1081)
 
 [node name="Area2D" type="Area2D" parent="."]
+script = ExtResource("3_qdnac")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
-position = Vector2(1, 882.5)
+position = Vector2(89, 876)
 shape = SubResource("RectangleShape2D_mspuc")

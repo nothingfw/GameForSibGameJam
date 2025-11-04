@@ -1,7 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://d24bks5vrhdqg"]
+[gd_scene load_steps=6 format=3 uid="uid://d24bks5vrhdqg"]
 
 [ext_resource type="Texture2D" uid="uid://s4ecnhg366f2" path="res://Back/Location7.png" id="1_gy321"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_wl2vu"]
+[ext_resource type="Script" uid="uid://cuni2kw3q7r5q" path="res://Scripts/Triggers/Exit0Loc7.cs" id="3_wl2vu"]
+[ext_resource type="Script" uid="uid://dt3udfip30tsu" path="res://Scripts/Triggers/Exit1Loc7.cs" id="4_k30no"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_k30no"]
 size = Vector2(124, 238.5)
@@ -26,6 +28,7 @@ position = Vector2(245, 568)
 
 [node name="Area2D" type="Area2D" parent="."]
 position = Vector2(17, 17)
+script = ExtResource("3_wl2vu")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
 position = Vector2(87, 193)
@@ -33,6 +36,7 @@ shape = SubResource("RectangleShape2D_k30no")
 
 [node name="Area2D2" type="Area2D" parent="."]
 position = Vector2(17, 17)
+script = ExtResource("4_k30no")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
 position = Vector2(1851, 925)

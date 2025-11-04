@@ -1,13 +1,15 @@
-[gd_scene load_steps=5 format=3 uid="uid://8pg2v4qdpavr"]
+[gd_scene load_steps=7 format=3 uid="uid://8pg2v4qdpavr"]
 
 [ext_resource type="Texture2D" uid="uid://t6d487hyth2c" path="res://Back/Location13.jpg" id="1_hc8ks"]
 [ext_resource type="PackedScene" uid="uid://b0lij7ra65gq8" path="res://Scenes/Player.tscn" id="2_xpsug"]
+[ext_resource type="Script" uid="uid://dm8rd4m7ivrm3" path="res://Scripts/Triggers/Exit0Loc13.cs" id="3_xpsug"]
+[ext_resource type="Script" uid="uid://njn6l7a4qvq1" path="res://Scripts/Triggers/Exit1Loc13.cs" id="4_ysqlt"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ysqlt"]
 size = Vector2(333.5, 66)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_58ibb"]
-size = Vector2(56, 390)
+size = Vector2(64.3125, 333.625)
 
 [node name="Location13" type="Node2D"]
 
@@ -26,17 +28,20 @@ build_mode = 1
 polygon = PackedVector2Array(-3, 737, 177, 817, 271, 785, 312, 776, 646, 625, 688, 573, 668, 501, 661, 458, 658, 410, 1770, 391, 1817, 376, 1885, 384, 1914, 401, 1921, 1076, -1, 1076)
 
 [node name="Player" parent="." instance=ExtResource("2_xpsug")]
-position = Vector2(1157, 726)
+position = Vector2(803.00024, 663)
 scale = Vector2(1.5277828, 1.6145847)
 
 [node name="Area2D" type="Area2D" parent="."]
+script = ExtResource("3_xpsug")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
 position = Vector2(834.25, 1083)
 shape = SubResource("RectangleShape2D_ysqlt")
 
 [node name="Area2D2" type="Area2D" parent="."]
+position = Vector2(565, -41)
+script = ExtResource("4_ysqlt")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
-position = Vector2(1911, 614)
+position = Vector2(1354, 704)
 shape = SubResource("RectangleShape2D_58ibb")
