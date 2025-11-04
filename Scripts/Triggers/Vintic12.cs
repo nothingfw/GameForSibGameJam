@@ -1,0 +1,66 @@
+using Godot;
+
+public partial class Vintic12 : Area2D
+{
+	[Export] private Texture2D[] _npcTextures;
+	private int[] _indexChoices = null;
+	private bool _playerInRange;
+	private string[] _dialogues =
+	{
+        "Винтик!"
+	};
+	private string[] _choices =
+	{
+        "Винтик!"
+	};
+
+	public override void _Ready()
+	{
+		// Проверяем, не собран ли уже винтик
+		if (Vintic.IsVinticCollected("Vintic12"))
+		{
+			QueueFree(); // Удаляем винтик, если уже собран
+			return;
+		}
+
+		BodyEntered += OnBodyEntered;
+		BodyExited += OnBodyExited;
+	}
+
+	private void OnBodyEntered(Node body)
+	{
+		if (body.IsInGroup("player"))
+		{
+			_playerInRange = true;
+			Player.ShowHint("Press E");
+		}
+	}
+
+	private void OnBodyExited(Node body)
+	{
+		if (body.IsInGroup("player"))
+		{
+			_playerInRange = false;
+			Player.HideHint();
+		}
+	}
+
+	public override void _Process(double delta)
+	{
+		if (_playerInRange && Input.IsActionJustPressed("interact") && Main.IsDialogActive == false)
+		{
+			// Устанавливаем флаг, что винтик собран
+			Vintic.SetVinticCollected("Vintic12", true);
+			
+			// Создаем диалог
+			var packedScene = ResourceLoader.Load<PackedScene>("res://Scenes/Main.tscn");
+			var dialogue = packedScene.Instantiate<Main>();
+			dialogue.SetDialogues(_dialogues, _npcTextures, _choices, _indexChoices);
+			GetTree().Root.AddChild(dialogue);
+			
+			// Убираем подсказку и удаляем винтик
+			Player.HideHint();
+			QueueFree();
+		}
+	}
+}
